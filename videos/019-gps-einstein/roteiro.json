@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["O GPS DEPENDE", "DE EINSTEIN"], "fala": ["O GPS do seu celular depende de Einstein."], "sons": [["celular", "bipe"]]},
+ {"topo": "LÁ EM CIMA", "destaque": ["20 MIL KM DE ALTURA", "RELÓGIOS ATÔMICOS"], "fala": ["A vinte mil quilômetros daqui, satélites carregam relógios atômicos."], "sons": [["satélites", "passa"], ["relógios", "relogio", 0.8, 1.4]]},
+ {"topo": "COMO FUNCIONA", "destaque": ["4 SATÉLITES", "= SUA POSIÇÃO"], "fala": ["Com o sinal de quatro deles, o celular calcula onde você está."], "sons": [["sinal", "radio", 0.8, 1.2], ["quatro", "numero"], ["está", "destaque"]]},
+ {"topo": "O TEMPO MUDA", "destaque": ["+38 MICROSSEGUNDOS", "POR DIA"], "fala": ["Mas lá o tempo passa diferente: os relógios adiantam trinta e oito milionésimos de segundo por dia."], "sons": [["diferente", "estica"], ["trinta", "contagem"]]},
+ {"topo": "PARECE NADA...", "destaque": ["ERRO DE UNS 10 KM", "POR DIA"], "fala": ["Parece nada. Mas sem correção, o mapa erraria uns dez quilômetros por dia!"], "sons": [["correção", "falha"], ["dez", "impacto"]]},
+ {"topo": "EINSTEIN ACERTOU", "destaque": ["OS RELÓGIOS SÃO", "AJUSTADOS"], "fala": ["Por isso eles são ajustados, do jeito que a teoria dele previu."], "sons": [["ajustados", "trava"], ["previu", "brilho"]]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]

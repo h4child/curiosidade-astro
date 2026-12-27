@@ -138,8 +138,3 @@ git push origin main
 ```
 
 O GitHub recusa arquivos de 100 MB ou mais; por isso o motor limita a taxa a 10 Mbit/s.
-
-## 10. Na fila
-
-`015-coracao-de-plutao`, `016-dia-de-venus` e `017-lua-de-duas-cores` já têm roteiro, narração e cena. Falta
-acrescentar os `sons`, gerar, conferir e escrever o `POSTAR.md`.

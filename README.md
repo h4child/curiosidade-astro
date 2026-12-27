@@ -27,7 +27,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 016 | O dia que dura mais que um ano | 30 s | [vídeo](videos/016-dia-de-venus/o-dia-que-dura-mais-que-um-ano.mp4) | [postar](videos/016-dia-de-venus/POSTAR.md) |
 | 017 | A lua de duas cores | 32 s | [vídeo](videos/017-lua-de-duas-cores/a-lua-de-duas-cores.mp4) | [postar](videos/017-lua-de-duas-cores/POSTAR.md) |
 | 018 | Em Marte, o pôr do sol é azul | 29 s | [vídeo](videos/018-por-do-sol-azul/o-por-do-sol-de-marte-e-azul.mp4) | [postar](videos/018-por-do-sol-azul/POSTAR.md) |
-| 019 | O GPS depende de Einstein | | ainda não gerado | |
+| 019 | O GPS depende de Einstein | 32 s | [vídeo](videos/019-gps-einstein/o-gps-depende-de-einstein.mp4) | [postar](videos/019-gps-einstein/POSTAR.md) |
 
 ## Pastas
 
