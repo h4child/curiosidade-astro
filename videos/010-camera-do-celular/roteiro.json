@@ -1,0 +1,9 @@
+[
+  {"topo": "VOCÊ SABIA...?", "titulo": ["A CÂMERA DO SEU CELULAR", "NASCEU NA NASA"], "fala": ["A câmera do seu celular nasceu na NASA!"], "sons": [["câmera", "camera"], ["NASA", "camera"]]},
+  {"topo": "ANOS 90", "destaque": ["CÂMERAS PARA VIAJAR", "ENTRE OS PLANETAS"], "fala": ["Nos anos noventa, a NASA precisava de câmeras menores para as suas naves."], "sons": [["NASA", "zumbido", 1, 3.5], ["naves", "rasante", 0.8]]},
+  {"topo": "QUAL ERA O PROBLEMA?", "destaque": ["GRANDES, PESADAS", "E GASTAVAM MUITO"], "fala": ["As daquela época eram grandes, e gastavam muita energia."], "sons": [["grandes", "metal", 0.8], ["gastavam", "falha"]]},
+  {"topo": "A IDEIA GENIAL", "destaque": ["UMA CÂMERA INTEIRA", "DENTRO DE UM CHIP"], "fala": ["Aí o engenheiro Eric Fossum teve uma ideia: colocar a câmera inteira dentro de um chip."], "sons": [["ideia", "faisca"], ["colocar", "encolhe"], ["chip", "trava"]]},
+  {"topo": "QUANTA ENERGIA?", "destaque": ["CEM VEZES", "MENOS ENERGIA"], "fala": ["Funcionou! E gastava cem vezes menos energia."], "sons": [["Funcionou", "ligar", 1.2], ["cem", "contagem"]]},
+  {"topo": "HOJE", "destaque": ["7 BILHÕES DE SENSORES", "FEITOS POR ANO"], "fala": ["Hoje são feitos sete bilhões por ano. Eles estão em celulares, carros, e até em cápsulas que filmam o corpo por dentro."], "sons": [["sete", "contagem", 1.1], ["celulares", "clique"], ["carros", "clique"], ["cápsulas", "pop"], ["corpo", "bolhas", 0.8, 1.5]]},
+  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
