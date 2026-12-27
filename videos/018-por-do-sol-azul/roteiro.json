@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["EM MARTE, O PÔR", "DO SOL É AZUL"], "fala": ["Em Marte, o pôr do sol é azul."], "sons": [["azul", "brilho"]]},
+ {"topo": "DE DIA", "destaque": ["O CÉU É", "ALARANJADO"], "fala": ["De dia, o céu de Marte é cor de caramelo."], "sons": [["Marte", "vento", 0.6, 2.2]]},
+ {"topo": "NO FIM DA TARDE", "destaque": ["O AZUL APARECE", "EM VOLTA DO SOL"], "fala": ["Mas quando o Sol vai se pondo, o céu em volta dele fica azulado."], "sons": [["pondo", "desce", 0.7], ["azulado", "brilho", 0.9]]},
+ {"topo": "POR QUÊ?", "destaque": ["POEIRA MUITO FINA", "NO AR"], "fala": ["O motivo é a poeira: ela é tão fina que deixa a luz azul passar um pouco melhor."], "sons": [["poeira", "vento", 0.7, 1.8], ["azul", "faisca"]]},
+ {"topo": "O SOL DE LÁ", "destaque": ["PARECE MENOR", "2/3 DO TAMANHO"], "fala": ["E o Sol parece menor, com dois terços do tamanho que a gente vê aqui."], "sons": [["menor", "encolhe"], ["terços", "numero"]]},
+ {"topo": "NA TERRA", "destaque": ["É QUASE", "O CONTRÁRIO"], "fala": ["Na Terra é quase o contrário: o céu é azul de dia, e avermelhado no fim da tarde."], "sons": [["Terra", "chega"], ["avermelhado", "brilho", 0.7]]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
