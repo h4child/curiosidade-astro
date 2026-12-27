@@ -1,6 +1,6 @@
-"""Gera narracao.flac e tempos.json (início e fim de cada palavra) do vídeo 003.
+"""Gera narracao.flac e tempos.json (início e fim de cada palavra) a partir de roteiro.json.
 
-Uso: python narrar.py PASTA_SUPERTONIC PASTA_WHISPER [--voz N]
+Uso: python narrar.py PASTA_SUPERTONIC PASTA_WHISPER [--voz N] [--pasta PASTA_DO_VIDEO]
 PASTA_SUPERTONIC: modelo Supertonic 3 no formato do sherpa-onnx.
 PASTA_WHISPER: Whisper small no formato do faster-whisper; mede o tempo das palavras.
 Requer sherpa-onnx, faster-whisper, numpy e ffmpeg.
@@ -17,6 +17,8 @@ from faster_whisper import WhisperModel
 
 AQUI = Path(__file__).resolve().parent
 PAUSA_FRASE, PAUSA_CENA = 0.22, 0.5
+# Grafias que fazem a voz falar certo; as legendas usam o texto do roteiro.
+PRONUNCIA = {"Encélado": "Ensélado"}
 
 
 def sintetizador(pasta):
@@ -66,9 +68,9 @@ def main():
     p.add_argument("supertonic", type=Path)
     p.add_argument("whisper", type=Path)
     p.add_argument("--voz", type=int, default=5)
-    p.add_argument("--saida", type=Path, default=AQUI)
+    p.add_argument("--pasta", type=Path, default=AQUI, help="onde está o roteiro.json e onde sai o resultado")
     a = p.parse_args()
-    roteiro = json.loads((AQUI / "roteiro.json").read_text())
+    roteiro = json.loads((a.pasta / "roteiro.json").read_text())
     tts, whisper = sintetizador(a.supertonic), WhisperModel(str(a.whisper), device="cpu", compute_type="int8")
     g = sherpa_onnx.GenerationConfig()
     g.sid, g.num_steps, g.speed, g.extra = a.voz, 12, 1.08, {"lang": "pt"}
@@ -83,7 +85,10 @@ def main():
         ini, palavras = t, []
         juntar(np.zeros(int(0.15 * sr), np.float32))
         for frase in cena["fala"]:
-            x = aparar(np.array(tts.generate(frase, g).samples, np.float32), sr)
+            falada = frase
+            for escrita, som in PRONUNCIA.items():
+                falada = falada.replace(escrita, som)
+            x = aparar(np.array(tts.generate(falada, g).samples, np.float32), sr)
             x *= 0.09 / np.sqrt((x**2).mean())
             pal, ouvido = tempos_palavras(frase, x, sr, whisper)
             print("ROTEIRO:", frase, "\nOUVIDO: ", ouvido)
@@ -94,8 +99,8 @@ def main():
         cenas.append({"inicio": round(ini, 3), "fim": round(t, 3), "palavras": palavras})
     som = np.clip(np.concatenate(partes), -1, 1)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
-                    str(a.saida / "narracao.flac")], input=som.astype("<f4").tobytes(), check=True)
-    (a.saida / "tempos.json").write_text(json.dumps(cenas, ensure_ascii=False, indent=1))
+                    str(a.pasta / "narracao.flac")], input=som.astype("<f4").tobytes(), check=True)
+    (a.pasta / "tempos.json").write_text(json.dumps(cenas, ensure_ascii=False, indent=1))
     print("duração", round(t, 2), [round(c["fim"] - c["inicio"], 1) for c in cenas])
 
 

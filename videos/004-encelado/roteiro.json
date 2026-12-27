@@ -1,0 +1,16 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["A LUA QUE JOGA", "ÁGUA NO ESPAÇO"],
+  "fala": ["Existe uma lua que joga água no espaço."]},
+ {"topo": "ENCÉLADO, LUA DE SATURNO", "destaque": ["500 KM DE LARGURA", "TODA COBERTA DE GELO"],
+  "fala": ["O nome dela é Encélado.", "Ela gira em torno de Saturno, e é toda coberta de gelo."]},
+ {"topo": "POLO SUL DE ENCÉLADO", "destaque": ["4 RACHADURAS GIGANTES", "MAIS DE 100 KM CADA"],
+  "fala": ["No polo sul, quatro rachaduras gigantes cortam a superfície.", "Cada uma tem mais de cem quilômetros."]},
+ {"topo": "DE ONDE VEM A ÁGUA?", "destaque": ["UM OCEANO ESCONDIDO", "EMBAIXO DO GELO"],
+  "fala": ["É por elas que escapam jatos de gelo e vapor, vindos de um oceano escondido embaixo do gelo."]},
+ {"topo": "A CASSINI PASSOU POR AQUI", "destaque": ["ELA ACHOU SAL", "E MOLÉCULAS ORGÂNICAS"],
+  "fala": ["A sonda Cassini voou por dentro dos jatos, e achou sal e moléculas orgânicas."]},
+ {"topo": "PODE EXISTIR VIDA LÁ?",
+  "fala": ["Por isso, é um dos melhores lugares para procurar vida fora da Terra."]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true,
+  "fala": ["Siga o canal para mais curiosidades!"]}
+]
