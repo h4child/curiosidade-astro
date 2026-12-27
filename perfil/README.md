@@ -1,6 +1,6 @@
 # Imagem de perfil
 
-Três opções para o @curiosidade.astro, em 1080x1080. O assunto cabe no círculo do Instagram.
+Três opções para o @curiosidade.astro, em 1080x1080, com o nome do canal escrito. Tudo cabe no círculo do Instagram.
 
 | Opção | Arquivo |
 |---|---|
@@ -22,3 +22,5 @@ São imagens em 3D feitas com o motor dos vídeos, não fotos.
 
 1. `bash ../videos/motor3d/baixar.sh PASTA_NPM`
 2. `python gerar.py PASTA_NPM` (ou só uma: `python gerar.py PASTA_NPM saturno`)
+
+O nome usa a fonte Inter Display Black (caminho em `FONTE`, no `gerar.py`).

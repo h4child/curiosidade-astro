@@ -9,7 +9,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "videos/motor3d"))
@@ -23,13 +23,36 @@ FOCAL = 4000.0
 CEU = girar((0, 1, 0), 75)  # tira do centro a emenda do mapa do céu
 
 
+FONTE = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
+AMARELO = "#FFD23F"  # o mesmo dos vídeos
+
+
+def mirar(m, pos, focal, giro, sobe):
+    """Câmera virada para a origem, com o assunto acima do centro para dar lugar ao nome."""
+    m.comecar(pos, (0, 0, 0), focal, giro)
+    m.comecar(pos, -m.q[9:12] * sobe, focal, giro)
+
+
+def nome_do_canal(q):
+    """Escreve curiosidade.astro em duas linhas, dentro do círculo, sobre um fundo escurecido."""
+    y = np.arange(LADO)[:, None, None] / LADO
+    q = (q * (1 - 0.88 * suave(y, 0.50, 0.66))).astype(np.uint8)
+    im = Image.fromarray(q)
+    d = ImageDraw.Draw(im)
+    fonte = ImageFont.truetype(FONTE, 100)
+    fonte = ImageFont.truetype(FONTE, int(100 * 0.85 * LADO / d.textlength("curiosidade", fonte)))
+    for texto, base, cor in (("curiosidade", 0.715, "white"), (".astro", 0.850, AMARELO)):
+        d.text((LADO / 2, base * LADO), texto, cor, fonte, anchor="ms")
+    return im
+
+
 def saturno(m):
     c = m.mapa("saturno", 4096).astype(np.float32) / 255
     c = np.clip(c.mean(2, keepdims=True) + (c - c.mean(2, keepdims=True)) * 1.6, 0, 1) ** 1.8 * np.array([1.12, 1.0, 0.84])
     sat = Corpo((np.clip(c, 0, 1) * 255).astype(np.uint8), achat=0.902, ambiente=0.006, macio=0.05, borda=0.30)
     sat.anel, sat.faixa = m.aneis_de_saturno()
     sol, eixo = unitario([-0.62, 0.40, 0.75]), np.array([0.0, 1.0, 0.0])
-    m.comecar(9.6 * direcao(0, 21), (0, 0, 0), FOCAL * 0.97, 20)
+    mirar(m, 9.6 * direcao(0, 21), FOCAL * 0.88, 20, 1.02)
     m.corpo(sat, sol)
     m.via_lactea = 1.6
     m.fundo(CEU, 1.6)
@@ -44,7 +67,7 @@ def buraco_negro(m):
     c = cena.Cena(m)
     c.ceu = (c.ceu * 0.28).astype(np.uint8)  # céu mais escuro, para o disco se destacar em tamanho pequeno
     dist, pos = 27.0, 27.0 * direcao(20, 7)
-    m.comecar(pos, (0, 0, 0), 3700, -16)
+    mirar(m, pos, 3300, -16, 3.6)
     bmax = dist / np.sqrt(1 - 1 / dist)
     cena.tabela(dist, bmax, c.tab, c.fim)
     cena.desenhar(m.q, c.tab, c.fim, bmax, c.ceu, c.rc, m.fino, 0.05, 6.0, m.img)
@@ -53,9 +76,9 @@ def buraco_negro(m):
 
 def interrogacao(m):
     """Uma interrogação feita com os anéis de Saturno; o ponto é a Terra."""
-    r, meia, topo = 0.182 * LADO, 0.062 * LADO, 0.322 * LADO  # raio do gancho, meia largura e altura do centro dele
+    r, meia, topo = 0.118 * LADO, 0.041 * LADO, 0.205 * LADO  # raio do gancho, meia largura e altura do centro dele
     m.comecar((0, 0, 10), (0, 0, 0), FOCAL)
-    tr, ty = 0.096 * LADO, topo + 2.50 * r  # raio e altura da Terra na tela
+    tr, ty = 0.063 * LADO, topo + 2.50 * r  # raio e altura da Terra na tela
     z = 10.0
     raio = tr * z / FOCAL
     terra = Corpo(m.terra(8192), raio=raio, centro=(0, (LADO / 2 - ty) * z / FOCAL, 0), ambiente=0.02, macio=0.06, borda=0.2)
@@ -103,7 +126,7 @@ def main():
     m = Mundo(npm)
     for nome in nomes:
         q = OPCOES[nome](m)
-        Image.fromarray(q).resize((1080, 1080), Image.LANCZOS).save(AQUI / f"perfil-{nome}.png")
+        nome_do_canal(q).resize((1080, 1080), Image.LANCZOS).save(AQUI / f"perfil-{nome}.png")
         print(nome, flush=True)
 
 
