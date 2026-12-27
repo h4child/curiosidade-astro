@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["O CÂNION QUE CORTA", "UM PLANETA"], "fala": ["Existe um cânion que corta um planeta."]},
+ {"topo": "VALLES MARINERIS, MARTE", "destaque": ["O MAIOR CÂNION", "CONHECIDO"], "fala": ["Ele fica em Marte, e se chama Valles Marineris."]},
+ {"topo": "QUAL É O TAMANHO?", "destaque": ["4 MIL KM", "QUASE A LARGURA DO BRASIL"], "fala": ["São quatro mil quilômetros de ponta a ponta.", "É quase a largura do Brasil!"]},
+ {"topo": "QUAL É A PROFUNDIDADE?", "destaque": ["ATÉ 9 KM", "O EVEREST CABERIA DENTRO"], "fala": ["Em alguns pontos, ele tem mais de nove quilômetros de profundidade.", "O Monte Everest caberia lá dentro."]},
+ {"topo": "E O GRAND CANYON?", "destaque": ["QUASE 6 VEZES", "MAIS FUNDO"], "fala": ["Ele é quase seis vezes mais fundo que o Grand Canyon."]},
+ {"topo": "COMO ELE SURGIU?", "destaque": ["O CHÃO DE MARTE", "RACHOU"], "fala": ["A principal ideia é que o chão de Marte rachou, há bilhões de anos."]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
