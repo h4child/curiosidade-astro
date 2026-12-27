@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["A LUA ESTÁ", "INDO EMBORA"], "fala": ["A Lua está indo embora."]},
+ {"topo": "A CADA ANO...", "destaque": ["3,8 CENTÍMETROS", "MAIS LONGE DA TERRA"], "fala": ["Todo ano, ela fica três vírgula oito centímetros mais longe da Terra."]},
+ {"topo": "É BEM DEVAGAR", "destaque": ["O RITMO DAS", "SUAS UNHAS CRESCENDO"], "fala": ["É mais ou menos a velocidade em que as suas unhas crescem."]},
+ {"topo": "COMO A GENTE SABE?", "destaque": ["ESPELHOS NA LUA", "DEIXADOS PELA APOLLO"], "fala": ["Sabemos disso porque os astronautas deixaram espelhos lá, e a gente mira neles com laser."]},
+ {"topo": "POR QUE ISSO ACONTECE?", "destaque": ["A CULPA É", "DAS MARÉS"], "fala": ["A culpa é das marés, que empurram a Lua para longe, e deixam os nossos dias mais longos."]},
+ {"topo": "O FIM DOS ECLIPSES", "destaque": ["EM 600 MILHÕES", "DE ANOS"], "fala": ["Daqui a uns seiscentos milhões de anos, não vai mais existir eclipse total do Sol."]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
