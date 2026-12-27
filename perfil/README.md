@@ -8,6 +8,8 @@ Três opções para o @curiosidade.astro, em 1080x1080, com o nome do canal escr
 | Saturno | [perfil-saturno.png](perfil-saturno.png) |
 | Buraco negro | [perfil-buraco-negro.png](perfil-buraco-negro.png) |
 
+Os arquivos `-redonda.png` são as mesmas imagens recortadas em círculo, com os cantos transparentes.
+
 ## Créditos
 
 São imagens em 3D feitas com o motor dos vídeos, não fotos.

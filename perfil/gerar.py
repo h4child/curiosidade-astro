@@ -118,6 +118,16 @@ def interrogacao(m):
     return m.terminar(0, 1.15, 0.15)
 
 
+def redonda(im):
+    """Recorta em círculo, com os cantos transparentes."""
+    lado = im.width
+    mascara = Image.new("L", (lado * 4, lado * 4))
+    ImageDraw.Draw(mascara).ellipse((0, 0, lado * 4 - 1, lado * 4 - 1), fill=255)
+    im = im.convert("RGBA")
+    im.putalpha(mascara.resize((lado, lado), Image.LANCZOS))
+    return im
+
+
 OPCOES = {"interrogacao": interrogacao, "saturno": saturno, "buraco-negro": buraco_negro}
 
 
@@ -126,7 +136,9 @@ def main():
     m = Mundo(npm)
     for nome in nomes:
         q = OPCOES[nome](m)
-        nome_do_canal(q).resize((1080, 1080), Image.LANCZOS).save(AQUI / f"perfil-{nome}.png")
+        im = nome_do_canal(q).resize((1080, 1080), Image.LANCZOS)
+        im.save(AQUI / f"perfil-{nome}.png")
+        redonda(im).save(AQUI / f"perfil-{nome}-redonda.png")
         print(nome, flush=True)
 
 
