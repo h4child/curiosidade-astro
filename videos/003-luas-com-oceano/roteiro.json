@@ -1,0 +1,14 @@
+[
+ {"mapa": "europa-2k.jpg", "topo": "VOCÊ SABIA...?", "titulo": ["LUAS COM MAIS", "ÁGUA QUE A TERRA!"],
+  "fala": ["Você sabia que existem luas com mais água do que a Terra?"]},
+ {"mapa": "europa-2k.jpg", "topo": "EUROPA, LUA DE JÚPITER", "destaque": ["OCEANO ESCONDIDO", "2x A ÁGUA DOS NOSSOS MARES"],
+  "fala": ["Essa é Europa, uma lua de Júpiter.", "Debaixo dessa casca de gelo, deve existir um oceano salgado, com cerca de duas vezes a água dos nossos mares."]},
+ {"mapa": "ganymede-2k.jpg", "topo": "GANIMEDES, A MAIOR DE TODAS", "destaque": ["OCEANO DE 100 KM", "10x MAIS FUNDO QUE O NOSSO"],
+  "fala": ["Ganimedes é a maior das luas do Sistema Solar, maior até que o planeta Mercúrio.", "O oceano dela pode ter cem quilômetros de profundidade, e ser dez vezes mais fundo que o nosso."]},
+ {"mapa": "enceladus-4k.jpg", "topo": "ENCÉLADO, LUA DE SATURNO", "destaque": ["JATOS DE ÁGUA NO ESPAÇO", "SAEM DESTAS RACHADURAS"],
+  "fala": ["Já a lua Encélado, de Saturno, é bem pequena.", "Mas a água do seu oceano escapa para o espaço, em jatos que saem dessas rachaduras no polo sul."]},
+ {"mapa": "europa-2k.jpg", "topo": "PODE EXISTIR VIDA LÁ?", "destaque": ["SONDA EUROPA CLIPPER", "CHEGA A JÚPITER EM 2030"],
+  "fala": ["E onde tem água, pode existir vida.", "A sonda Europa Clipper, da NASA, chega a Júpiter em dois mil e trinta, para investigar."]},
+ {"mapa": "ganymede-2k.jpg", "final": true, "topo": "AGORA VOCÊ SABE!",
+  "fala": ["Curta o vídeo, e siga o canal para mais curiosidades!"]}
+]

@@ -37,14 +37,14 @@ def titulo(d):
     d.text((CX, 996), "QUE VOCÊ NUNCA VÊ", font=base.fonte("Black", 90), fill="#FFD23F", anchor="mm")
 
 
-def ceu(arquivo):
-    """Estrelas reais do catálogo, numa janela de céu em volta de Órion."""
+def ceu(arquivo, ra0=84, dec0=0):
+    """Estrelas reais do catálogo, numa janela de céu centrada em (ra0, dec0); o padrão é Órion."""
     q = np.zeros((H, W, 3), np.float32)
     escala = H / 75  # pixels por grau
     for s in json.loads(arquivo.read_text())["features"]:
         ra, dec = s["geometry"]["coordinates"]
-        dra = (ra - 84 + 180) % 360 - 180
-        x, y = CX - dra * np.cos(np.radians(dec)) * escala, H / 2 - dec * escala
+        dra = (ra - ra0 + 180) % 360 - 180
+        x, y = CX - dra * np.cos(np.radians(dec)) * escala, H / 2 - (dec - dec0) * escala
         if not (12 < x < W - 13 and 12 < y < H - 13):
             continue
         mag, bv = float(s["properties"]["mag"]), float(s["properties"]["bv"] or 0.5)
