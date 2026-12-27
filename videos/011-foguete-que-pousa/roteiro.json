@@ -1,0 +1,9 @@
+[
+  {"topo": "VOCÊ SABIA...?", "titulo": ["O FOGUETE QUE VOLTA", "E POUSA EM PÉ"], "fala": ["Este foguete vai ao espaço, volta, e pousa em pé!"], "sons": [["Este", "motor", 1, 3]]},
+  {"topo": "COMO ERA ANTES?", "destaque": ["USADOS UMA VEZ", "E JOGADOS FORA"], "fala": ["Durante décadas, foguetes eram usados uma vez só, e caíam no mar."], "sons": [["foguetes", "vento", 1, 3], ["caíam", "desce"], ["mar", "estrondo", 0.7]]},
+  {"topo": "FALCON 9, DA SPACEX", "destaque": ["A PARTE DE BAIXO", "VOLTA SOZINHA"], "fala": ["O Falcon nove, da SpaceX, mudou isso: a parte de baixo volta sozinha para a Terra."], "sons": [["mudou", "passa"], ["volta", "rasante"]]},
+  {"topo": "QUAL É O TAMANHO?", "destaque": ["41 METROS", "UM PRÉDIO DE 14 ANDARES"], "fala": ["Ela tem quarenta e um metros. É como pousar um prédio de catorze andares."], "sons": [["quarenta", "numero"], ["prédio", "grave"]]},
+  {"topo": "COMO ELE FREIA?", "destaque": ["RELIGA O MOTOR", "E ABRE AS PERNAS"], "fala": ["Para frear, ela religa o motor no ar, e abre as pernas pouco antes de tocar o chão."], "sons": [["religa", "explosao", 1.1], ["religa", "motor", 1.2, 4.6], ["pernas", "trava", 1.1], ["chão", "impacto"]]},
+  {"topo": "O RECORDE", "destaque": ["37 VOOS", "COM O MESMO FOGUETE"], "fala": ["E depois ela voa de novo! Uma delas já fez trinta e sete viagens."], "sons": [["voa", "explosao"], ["voa", "motor", 1.1, 4.2], ["trinta", "contagem"]]},
+  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
