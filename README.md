@@ -31,6 +31,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 
 ## Pastas
 
+- `perfil/`: opções de imagem de perfil do canal.
 - `videos/NNN-nome/`: um vídeo, com roteiro, narração, cena e textos.
 - `videos/motor3d/`: o motor que desenha em 3D, sem placa de vídeo.
 - `videos/ferramentas/`: preparar o computador e conferir o vídeo pronto.
