@@ -1,0 +1,9 @@
+[
+  {"topo": "VOCÊ SABIA...?", "titulo": ["A VIAGEM À LUA MAIS", "BARATA QUE UM FILME"], "fala": ["Este país pousou na Lua gastando menos que um filme!"], "sons": [["pousou", "grave", 0.8], ["filme", "moedas", 0.8]]},
+  {"topo": "QUE PAÍS É ESSE?", "destaque": ["ÍNDIA, 2023", "MISSÃO CHANDRAYAAN-3"], "fala": ["Foi a Índia, em dois mil e vinte e três, com a nave Chandrayaan três."], "sons": [["Índia", "batida"], ["nave", "motor", 0.8, 2.2]]},
+  {"topo": "QUANTO CUSTOU?", "destaque": ["75 MILHÕES DE DÓLARES", "INTERESTELAR: 165 MILHÕES"], "fala": ["Custou uns setenta e cinco milhões de dólares. O filme Interestelar custou mais que o dobro!"], "sons": [["setenta", "contagem"], ["dólares", "moedas"], ["dobro", "moedas", 1.2]]},
+  {"topo": "ONDE ELA POUSOU?", "destaque": ["PERTO DO POLO SUL", "NINGUÉM TINHA IDO LÁ"], "fala": ["E desceu perto do polo sul da Lua, onde ninguém tinha pousado antes."], "sons": [["desceu", "motor", 1, 3], ["ninguém", "suspense", 0.8]]},
+  {"topo": "DIAS ANTES...", "destaque": ["A NAVE DA RÚSSIA", "CAIU"], "fala": ["Dias antes, uma nave da Rússia tentou chegar lá, e caiu."], "sons": [["tentou", "desce"], ["caiu", "estrondo", 1.1]]},
+  {"topo": "UM CLUBE MUITO PEQUENO", "destaque": ["O 4º PAÍS A POUSAR", "EUA, URSS, CHINA E ÍNDIA"], "fala": ["A Índia foi só o quarto país da história a pousar inteiro na Lua."], "sons": [["quarto", "numero", 1.2], ["pousar", "grave", 0.7], ["Lua", "aplauso", 0.8, 2]]},
+  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
