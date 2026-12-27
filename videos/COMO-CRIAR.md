@@ -138,3 +138,19 @@ git push origin main
 ```
 
 O GitHub recusa arquivos de 100 MB ou mais; por isso o motor limita a taxa a 10 Mbit/s.
+
+## 10. Rotina diária
+
+Todos os dias, no horário de Brasília, duas tarefas agendadas do projeto cuidam do canal:
+
+- **02:00:** cria um vídeo novo, confere e envia para a `main`.
+- **15:00:** publica no Instagram o próximo da fila, na ordem dos números.
+
+O que já saiu fica em `publicados.json`. Quem publicar por fora da rotina precisa anotar, para não repetir:
+
+```bash
+python3 ferramentas/fila.py                       # mostra o próximo da fila
+python3 ferramentas/fila.py --registrar NNN LINK  # anota um vídeo publicado
+```
+
+Todo vídeo numerado que está na `main` entra na fila. Só envie vídeo conferido.
