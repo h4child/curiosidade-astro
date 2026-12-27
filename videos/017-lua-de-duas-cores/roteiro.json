@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["A LUA DE", "DUAS CORES"], "fala": ["Existe uma lua metade preta, e metade branca."]},
+ {"topo": "JÁPETO, LUA DE SATURNO", "destaque": ["UM LADO É ESCURO", "O OUTRO BRILHA COMO NEVE"], "fala": ["O nome dela é Jápeto, e ela gira em torno de Saturno."]},
+ {"topo": "O MISTÉRIO DE 1671", "destaque": ["ELA APARECIA", "E SUMIA"], "fala": ["Quando o astrônomo Cassini descobriu essa lua, ela sumia sempre que ia para o outro lado de Saturno."]},
+ {"topo": "O LADO ESCURO", "destaque": ["POEIRA DE", "OUTRA LUA"], "fala": ["É que um lado dela é coberto de poeira escura.", "A poeira vem, provavelmente, de outra lua: Febe."]},
+ {"topo": "UMA MURALHA NO EQUADOR", "destaque": ["1.300 KM DE MONTANHAS", "ATÉ 20 KM DE ALTURA"], "fala": ["E ela ainda tem uma cordilheira bem no equador, com até vinte quilômetros de altura."]},
+ {"topo": "PARECE UMA NOZ", "destaque": ["NINGUÉM SABE", "COMO SE FORMOU"], "fala": ["Parece uma noz, e ninguém sabe ao certo como isso se formou."]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]

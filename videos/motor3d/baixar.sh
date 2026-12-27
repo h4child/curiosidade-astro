@@ -13,3 +13,8 @@ for p in artastra@1.0.8 astraeus-data@0.15.2 satviz@0.5.1 three-globe@2.45.7 d3-
   tar -xzf "$arquivo" -C "$nome"
   rm "$arquivo"
 done
+# Modelos 3D da NASA (sem direitos autorais); só as pastas usadas nos vídeos.
+if [ ! -d nasa-3d-resources ]; then
+  git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nasa/NASA-3D-Resources nasa-3d-resources
+  git -C nasa-3d-resources sparse-checkout set "3D Models/Saturn V" "3D Models/Cassini-Huygens (A)" "3D Models/Wide Field Planetary Camera"
+fi

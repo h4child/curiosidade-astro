@@ -44,6 +44,18 @@ def girar(eixo, graus):
     return np.eye(3) + np.sin(a) * k + (1 - np.cos(a)) * k @ k
 
 
+def orientar(para, lon, lat):
+    """Matriz mundo -> corpo que vira o ponto (lon, lat) do mapa para a direção `para`, com o norte para cima."""
+    def base(z, cima):
+        x = unitario(np.cross(cima, z))
+        return np.stack([x, np.cross(z, x), z])
+    z = direcao(lon, lat)
+    para = unitario(para)
+    a = (0, 1, 0) if abs(z[1]) < .98 else (0, 0, 1)
+    b = (0, 1, 0) if abs(para[1]) < .98 else (0, 0, 1)
+    return base(z, a).T @ base(para, b)
+
+
 def niveis(t, n=7):
     """Cópias cada vez menores do mapa, para o que está longe não cintilar."""
     r = [np.ascontiguousarray(t)]

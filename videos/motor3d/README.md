@@ -4,6 +4,8 @@ Desenha os vídeos 005 em diante, sem GPU. Cada vídeo leva uns 7 a 12 minutos e
 
 - `nucleo.py`: contas pesadas (numba): esferas com relevo e sombra, atmosfera, anéis, céu e pontos de luz.
 - `mundo.py`: mapas, corpos, câmera e acabamento da imagem.
+- `malha.py`: naves e objetos feitos de triângulos, com sombra e reflexo; abre modelos .glb da NASA.
+- `mar.py`: mar e céu de fim de tarde.
 - `gerar.py`: junta a cena, os textos e o som. A frase de cima fica em y=360 (`TOPO`).
 - `sons.py`: efeitos sonoros no momento em que a palavra é falada (campo "sons" do roteiro). Também troca só o som de um
   vídeo pronto. Os efeitos vêm dos pacotes npm `@fastmotion/sfx` e `game-sound-effects`, todos CC0 (sem crédito).
@@ -14,4 +16,4 @@ Cada pasta de vídeo tem `roteiro.json` (textos e fala), `tempos.json` e `narrac
 
 Para ver alguns segundos antes de gerar tudo: `python gerar.py PASTA PASTA_NPM --quadros 0 5 12 --folha teste.png`.
 
-Dependências: `pip install numpy scipy numba opencv-python-headless pillow` e ffmpeg.
+Dependências: `pip install numpy scipy numba opencv-python-headless pillow trimesh DracoPy` e ffmpeg.
