@@ -18,7 +18,7 @@ from faster_whisper import WhisperModel
 AQUI = Path(__file__).resolve().parent
 PAUSA_FRASE, PAUSA_CENA = 0.22, 0.5
 # Grafias que fazem a voz falar certo; as legendas usam o texto do roteiro.
-PRONUNCIA = {"Encélado": "Ensélado"}
+PRONUNCIA = {"Encélado": "Ensélado", "Valles Marineris": "Vales Marinéris", "é Io,": "é Ío,"}
 
 
 def sintetizador(pasta):

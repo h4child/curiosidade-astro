@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["O MONSTRO NO CENTRO", "DA NOSSA GALÁXIA"], "fala": ["Existe um monstro no centro da nossa galáxia."]},
+ {"topo": "SAGITÁRIO A*", "destaque": ["UM BURACO NEGRO", "NO MEIO DA VIA LÁCTEA"], "fala": ["O nome dele é Sagitário A estrela.", "É um buraco negro gigante."]},
+ {"topo": "QUANTO ELE PESA?", "destaque": ["4 MILHÕES DE SÓIS", "EM UM SÓ OBJETO"], "fala": ["Ele tem a massa de quatro milhões de sóis."]},
+ {"topo": "NEM A LUZ ESCAPA", "destaque": ["A GRAVIDADE", "ENTORTA A LUZ"], "fala": ["A gravidade é tão forte que entorta a luz das estrelas, e o que entra nunca mais sai."]},
+ {"topo": "FOTOGRAFADO EM 2022", "destaque": ["8 OBSERVATÓRIOS", "JUNTOS PELO MUNDO"], "fala": ["Em dois mil e vinte e dois, vimos a primeira foto dele.", "Foi preciso juntar oito observatórios ao redor do mundo."]},
+ {"topo": "ESTAMOS EM PERIGO?", "destaque": ["26 MIL ANOS-LUZ", "DE DISTÂNCIA"], "fala": ["Mas calma: ele está a vinte e seis mil anos-luz daqui."]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
