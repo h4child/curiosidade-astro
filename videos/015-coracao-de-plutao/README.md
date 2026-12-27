@@ -3,8 +3,6 @@
 Vídeo narrado de 30 s, 1080x1920, 30 fps, sobre um assunto só: Plutão e a sua geleira em forma de coração.
 É um voo contínuo de câmera em 3D, sem cortes. O último quadro encontra o primeiro, então o loop não tem emenda.
 
-Próximo lote: roteiro, narração e cena prontos; falta gerar o vídeo e pôr os efeitos sonoros.
-
 ## O que é foto e o que é 3D
 
 - Plutão: mapa da sonda New Horizons (pacote npm `astraeus-data`). Crédito obrigatório: NASA/JHUAPL/SwRI.
@@ -28,3 +26,4 @@ Próximo lote: roteiro, narração e cena prontos; falta gerar o vídeo e pôr o
 3. `python ../motor3d/gerar.py . PASTA_NPM o-planeta-anao-com-um-coracao.mp4`
 
 Voz sintética: Supertonic 3 (licença OpenRAIL-M), número 5.
+Efeitos sonoros: pacotes npm `@fastmotion/sfx` e `game-sound-effects` (CC0, sem crédito obrigatório).

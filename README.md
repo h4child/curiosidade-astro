@@ -23,9 +23,11 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 012 | A Lua está indo embora | 31 s | [vídeo](videos/012-lua-indo-embora/a-lua-esta-indo-embora.mp4) | [postar](videos/012-lua-indo-embora/POSTAR.md) |
 | 013 | Quantas Terras cabem no Sol? | 31 s | [vídeo](videos/013-terras-no-sol/quantas-terras-cabem-no-sol.mp4) | [postar](videos/013-terras-no-sol/POSTAR.md) |
 | 014 | A viagem à Lua mais barata que um filme | 31 s | [vídeo](videos/014-india-na-lua/a-viagem-a-lua-mais-barata-que-um-filme.mp4) | [postar](videos/014-india-na-lua/POSTAR.md) |
-| 015 | O planeta anão com um coração | | ainda não gerado | |
+| 015 | O planeta anão com um coração | 30 s | [vídeo](videos/015-coracao-de-plutao/o-planeta-anao-com-um-coracao.mp4) | [postar](videos/015-coracao-de-plutao/POSTAR.md) |
 | 016 | O dia que dura mais que um ano | | ainda não gerado | |
 | 017 | A lua de duas cores | | ainda não gerado | |
+| 018 | Em Marte, o pôr do sol é azul | | ainda não gerado | |
+| 019 | O GPS depende de Einstein | | ainda não gerado | |
 
 ## Pastas
 

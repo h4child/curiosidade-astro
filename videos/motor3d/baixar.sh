@@ -16,5 +16,5 @@ done
 # Modelos 3D da NASA (sem direitos autorais); só as pastas usadas nos vídeos.
 if [ ! -d nasa-3d-resources ]; then
   git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nasa/NASA-3D-Resources nasa-3d-resources
-  git -C nasa-3d-resources sparse-checkout set "3D Models/Saturn V" "3D Models/Cassini-Huygens (A)" "3D Models/Wide Field Planetary Camera"
+  git -C nasa-3d-resources sparse-checkout set "3D Models/Saturn V" "3D Models/Cassini-Huygens (A)" "3D Models/Wide Field Planetary Camera" "3D Models/Mars 2020 Perseverance Rover"
 fi

@@ -1,9 +1,9 @@
 [
- {"topo": "VOCÊ SABIA...?", "titulo": ["O PLANETA ANÃO COM", "UM CORAÇÃO"], "fala": ["Plutão tem um coração gigante."]},
- {"topo": "PLUTÃO", "destaque": ["MENOR QUE", "A NOSSA LUA"], "fala": ["Plutão é um planeta anão, menor que a nossa Lua."]},
- {"topo": "A DESCOBERTA: 2015", "destaque": ["SONDA NEW HORIZONS", "A PRIMEIRA A CHEGAR LÁ"], "fala": ["Em dois mil e quinze, uma sonda da NASA passou por lá, e fotografou esse coração."]},
- {"topo": "DO QUE ELE É FEITO?", "destaque": ["NITROGÊNIO CONGELADO", "1.000 KM DE LARGURA"], "fala": ["O lado esquerdo é uma geleira de nitrogênio, com mil quilômetros de largura."]},
- {"topo": "QUE FRIO É ESSE?", "destaque": ["-232 °C", "EM MÉDIA"], "fala": ["Faz tanto frio que o gelo de água fica duro como pedra, e forma montanhas."]},
- {"topo": "ELE SE MEXE", "destaque": ["O GELO FLUI", "COMO UMA GELEIRA"], "fala": ["E o coração se mexe: o gelo sobe, desce, e se renova devagar."]},
+ {"topo": "VOCÊ SABIA...?", "titulo": ["O PLANETA ANÃO COM", "UM CORAÇÃO"], "fala": ["Plutão tem um coração gigante."], "sons": [["coração", "brilho"]]},
+ {"topo": "PLUTÃO", "destaque": ["MENOR QUE", "A NOSSA LUA"], "fala": ["Plutão é um planeta anão, menor que a nossa Lua."], "sons": [["menor", "encolhe"]]},
+ {"topo": "A DESCOBERTA: 2015", "destaque": ["SONDA NEW HORIZONS", "A PRIMEIRA A CHEGAR LÁ"], "fala": ["Em dois mil e quinze, uma sonda da NASA passou por lá, e fotografou esse coração."], "sons": [["sonda", "passa"], ["fotografou", "camera"]]},
+ {"topo": "DO QUE ELE É FEITO?", "destaque": ["NITROGÊNIO CONGELADO", "1.000 KM DE LARGURA"], "fala": ["O lado esquerdo é uma geleira de nitrogênio, com mil quilômetros de largura."], "sons": [["geleira", "gelo2"], ["mil", "numero"]]},
+ {"topo": "QUE FRIO É ESSE?", "destaque": ["-232 °C", "EM MÉDIA"], "fala": ["Faz tanto frio que o gelo de água fica duro como pedra, e forma montanhas."], "sons": [["frio", "vento", 0.6, 1.6], ["pedra", "impacto", 0.8]]},
+ {"topo": "ELE SE MEXE", "destaque": ["O GELO FLUI", "COMO UMA GELEIRA"], "fala": ["E o coração se mexe: o gelo sobe, desce, e se renova devagar."], "sons": [["mexe", "grave", 0.7], ["sobe", "sobe", 0.6]]},
  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
 ]
