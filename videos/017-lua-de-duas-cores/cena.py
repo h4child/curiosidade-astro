@@ -82,4 +82,4 @@ class Cena:
         chega = float(suave(k, 2.9, 3.2) * (1 - suave(k, 3.85, 4.1)))
         p = self.po + 0.05 * np.sin(2 * np.pi * fase + np.arange(len(self.po)))[:, None]
         m.particulas(p, self.tam, 0.35 + 0.5 * chega, [1.0, 0.86 - 0.12 * chega, 0.74 - 0.25 * chega])
-        return m.terminar(n, 1.15 + 0.5 * float(suave(k, 2.6, 3.4) * (1 - suave(k, 5.2, 6.0))))
+        return m.terminar(n, 1.15 + 1.2 * float(suave(k, 2.9, 4.0) * (1 - suave(k, 5.5, 6.2))))
