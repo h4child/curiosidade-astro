@@ -1,9 +1,9 @@
 [
- {"topo": "VOCÊ SABIA...?", "titulo": ["O DIA QUE DURA", "MAIS QUE UM ANO"], "fala": ["Existe um planeta onde o dia dura mais que o ano."]},
- {"topo": "VÊNUS", "destaque": ["QUASE DO TAMANHO", "DA TERRA"], "fala": ["É Vênus, o nosso vizinho, quase do tamanho da Terra."]},
- {"topo": "UM ANO EM VÊNUS", "destaque": ["225 DIAS", "UMA VOLTA NO SOL"], "fala": ["Ele dá uma volta no Sol em duzentos e vinte e cinco dias."]},
- {"topo": "UM GIRO COMPLETO", "destaque": ["243 DIAS", "UMA VOLTA EM SI MESMO"], "fala": ["Mas para girar em torno de si mesmo, demora duzentos e quarenta e três."]},
- {"topo": "ELE GIRA AO CONTRÁRIO", "destaque": ["O SOL NASCE", "NO OESTE"], "fala": ["Além disso, Vênus gira ao contrário.", "Lá, o Sol nasce no oeste e se põe no leste."]},
- {"topo": "EMBAIXO DAS NUVENS", "destaque": ["467 °C", "DERRETE ATÉ CHUMBO"], "fala": ["Embaixo das nuvens faz quatrocentos e sessenta e sete graus, o bastante para derreter chumbo."]},
+ {"topo": "VOCÊ SABIA...?", "titulo": ["O DIA QUE DURA", "MAIS QUE UM ANO"], "fala": ["Existe um planeta onde o dia dura mais que o ano."], "sons": [["dia", "relogio", 0.8, 1.6]]},
+ {"topo": "VÊNUS", "destaque": ["QUASE DO TAMANHO", "DA TERRA"], "fala": ["É Vênus, o nosso vizinho, quase do tamanho da Terra."], "sons": [["Vênus", "chega"]]},
+ {"topo": "UM ANO EM VÊNUS", "destaque": ["225 DIAS", "UMA VOLTA NO SOL"], "fala": ["Ele dá uma volta no Sol em duzentos e vinte e cinco dias."], "sons": [["volta", "passa"], ["duzentos", "contagem"]]},
+ {"topo": "UM GIRO COMPLETO", "destaque": ["243 DIAS", "UMA VOLTA EM SI MESMO"], "fala": ["Mas para girar em torno de si mesmo, demora duzentos e quarenta e três."], "sons": [["girar", "rasante", 0.6], ["duzentos", "numero"]]},
+ {"topo": "ELE GIRA AO CONTRÁRIO", "destaque": ["O SOL NASCE", "NO OESTE"], "fala": ["Além disso, Vênus gira ao contrário.", "Lá, o Sol nasce no oeste e se põe no leste."], "sons": [["contrário", "desce", 0.7], ["nasce", "brilho", 0.8]]},
+ {"topo": "EMBAIXO DAS NUVENS", "destaque": ["467 °C", "DERRETE ATÉ CHUMBO"], "fala": ["Embaixo das nuvens faz quatrocentos e sessenta e sete graus, o bastante para derreter chumbo."], "sons": [["quatrocentos", "contagem"], ["derreter", "fogo", 0.9, 1.6]]},
  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
 ]
