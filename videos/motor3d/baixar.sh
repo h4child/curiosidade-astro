@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# Baixa os pacotes npm com as imagens e o catálogo de estrelas. Uso: bash baixar.sh PASTA_NPM
+# Baixa os pacotes npm com as imagens, os sons e o catálogo de estrelas. Uso: bash baixar.sh PASTA_NPM
 set -euo pipefail
 mkdir -p "$1"
 cd "$1"
 for p in artastra@1.0.8 astraeus-data@0.15.2 satviz@0.5.1 three-globe@2.45.7 d3-celestial@0.7.35 spacekit.js@0.1.1 \
-         @tracing-the-sky/engine@0.1.5 @johnmorrisdotca/wakusei-planets@1.5.2; do
+         @tracing-the-sky/engine@0.1.5 @johnmorrisdotca/wakusei-planets@1.5.2 \
+         @fastmotion/sfx@0.7.0 game-sound-effects@0.2.6; do
   nome=${p%@*}
   [ -d "$nome/package" ] && continue
   arquivo=$(npm pack --silent "$p")

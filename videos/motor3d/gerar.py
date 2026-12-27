@@ -21,6 +21,7 @@ from scipy.interpolate import CubicSpline
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import sons  # noqa: E402
 from mundo import Mundo  # noqa: E402
 
 
@@ -144,13 +145,11 @@ def main():
                 print(f"{k}/{len(partes)}", flush=True)
         (tmp / "lista.txt").write_text("".join(f"file '{f}'\n" for *_, f in partes))
         base.trilha(tmp / "som.wav")
+        sons.misturar(a.pasta.resolve(), a.npm, tmp / "som.wav", n / FPS, tmp / "mix.wav")
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
-             "-i", str(a.pasta / "narracao.flac"), "-stream_loop", "-1", "-i", str(tmp / "som.wav"),
-             "-filter_complex",
-             "[1]aresample=48000,pan=stereo|c0=c0|c1=c0[v];[2]volume=0.16[m];"
-             "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]",
-             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}",
+             "-i", str(tmp / "mix.wav"),
+             "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}",
              "-movflags", "+faststart", a.saida], check=True)
 
 

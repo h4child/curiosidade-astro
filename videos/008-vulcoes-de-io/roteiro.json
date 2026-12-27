@@ -1,0 +1,9 @@
+[
+  {"topo": "VOCÊ SABIA...?", "titulo": ["A LUA DOS", "400 VULCÕES"], "fala": ["Existe uma lua com uns quatrocentos vulcões."], "sons": [["quatrocentos", "grave", 0.8], ["vulcões", "explosao"]]},
+  {"topo": "IO, LUA DE JÚPITER", "destaque": ["O LUGAR MAIS VULCÂNICO", "DO SISTEMA SOLAR"], "fala": ["O nome dela é Io, e ela gira em torno de Júpiter.", "É o lugar mais vulcânico do Sistema Solar."], "sons": [["Júpiter", "zumbido", 0.8, 1.8], ["vulcânico", "fogo", 1, 2]]},
+  {"topo": "ERUPÇÕES GIGANTES", "destaque": ["ATÉ 400 KM", "DE ALTURA"], "fala": ["Algumas erupções chegam a quatrocentos quilômetros de altura."], "sons": [["erupções", "explosao", 1.1], ["erupções", "motor", 0.8, 3.2]]},
+  {"topo": "DE ONDE VEM O CALOR?", "destaque": ["JÚPITER APERTA IO", "SEM PARAR"], "fala": ["O calor vem de Júpiter.", "A gravidade dele estica e aperta essa lua sem parar."], "sons": [["calor", "fogo", 0.9, 1.5], ["estica", "estica"], ["aperta", "grave", 0.7]]},
+  {"topo": "O CHÃO SOBE E DESCE", "destaque": ["ATÉ 100 METROS", "ROCHA SÓLIDA!"], "fala": ["Até o chão de rocha se levanta e se abaixa, uns cem metros."], "sons": [["chão", "grave", 0.8], ["levanta", "sobe", 0.8], ["abaixa", "desce", 0.8]]},
+  {"topo": "POR QUE É AMARELA?", "destaque": ["TUDO COBERTO", "DE ENXOFRE"], "fala": ["E a cor amarela? É enxofre, que os vulcões espalham por toda parte."], "sons": [["enxofre", "fogo", 0.8, 2], ["espalham", "vento", 0.8, 1.6]]},
+  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
