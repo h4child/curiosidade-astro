@@ -1,0 +1,9 @@
+numpy
+scipy
+numba
+opencv-python-headless
+pillow
+trimesh
+DracoPy
+sherpa-onnx
+faster-whisper
