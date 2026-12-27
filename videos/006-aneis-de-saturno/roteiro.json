@@ -1,0 +1,9 @@
+[
+  {"topo": "VOCÊ SABIA...?", "titulo": ["OS ANÉIS QUE NÃO", "SÃO UM DISCO"], "fala": ["Os anéis de Saturno não são um disco sólido."], "sons": [["sólido", "gelo2", 1.2]]},
+  {"topo": "SATURNO", "destaque": ["282 MIL KM", "ANÉIS GIGANTESCOS"], "fala": ["De longe, eles parecem uma peça só.", "E se estendem por até duzentos e oitenta e dois mil quilômetros."], "sons": [["estendem", "passa", 0.8], ["quilômetros", "subgrave", 0.7]]},
+  {"topo": "CHEGANDO MAIS PERTO", "destaque": ["BILHÕES DE PEDAÇOS", "DE GELO E ROCHA"], "fala": ["Mas chegando perto, a gente vê bilhões de pedaços de gelo e rocha."], "sons": [["chegando", "sobe", 0.7], ["bilhões", "gelo"], ["pedaços", "gelo2"], ["gelo", "gelo"], ["rocha", "impacto", 0.8]]},
+  {"topo": "DENTRO DOS ANÉIS", "destaque": ["DE UM GRÃO DE POEIRA", "ATÉ UMA CASA"], "fala": ["Alguns são menores que um grão de areia.", "Outros são do tamanho de uma casa."], "sons": [["grão", "faisca"], ["casa", "impacto"]]},
+  {"topo": "QUAL É A ESPESSURA?", "destaque": ["SÓ 10 METROS", "NA MAIOR PARTE"], "fala": ["E o mais incrível: na maior parte, eles têm só uns dez metros de espessura."], "sons": [["incrível", "suspense", 0.8], ["dez", "numero"]]},
+  {"topo": "ELES VÃO SUMIR", "destaque": ["EM ATÉ 300 MILHÕES", "DE ANOS"], "fala": ["E eles estão sumindo, porque o gelo cai em Saturno como chuva."], "sons": [["sumindo", "encolhe"], ["cai", "brilho", 0.8], ["chuva", "vento", 0.7, 1.6]]},
+  {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
