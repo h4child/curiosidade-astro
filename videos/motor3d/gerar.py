@@ -144,8 +144,8 @@ def main():
             for k, _ in enumerate(pool.imap_unordered(parte, partes, chunksize=1), 1):
                 print(f"{k}/{len(partes)}", flush=True)
         (tmp / "lista.txt").write_text("".join(f"file '{f}'\n" for *_, f in partes))
-        base.trilha(tmp / "som.wav")
-        sons.misturar(a.pasta.resolve(), a.npm, tmp / "som.wav", n / FPS, tmp / "mix.wav")
+        vol = sons.fundo_musical(a.pasta.resolve(), n / FPS, base.trilha, tmp / "som.wav")
+        sons.misturar(a.pasta.resolve(), a.npm, tmp / "som.wav", n / FPS, tmp / "mix.wav", vol)
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
              "-i", str(tmp / "mix.wav"),

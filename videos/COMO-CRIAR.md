@@ -1,13 +1,13 @@
 # Como criar os vídeos do @curiosidade.astro
 
 Guia para uma pessoa ou outra sessão do Claude fazer um vídeo novo do começo ao fim. Os comandos partem da pasta
-`videos/`. Modelos prontos para copiar: `004-encelado` (o estilo aprovado), `011-foguete-que-pousa` (nave e mar) e
+`videos/`. **Modelo atual: `022-sete-minutos-de-terror`** (padrão novo, seção 1.1). Outros para copiar: `004-encelado`, `011-foguete-que-pousa` (nave e mar) e
 `014-india-na-lua` (nave na Lua).
 
 ## 1. Regras do canal
 
 - Português do Brasil. Vertical, 1080x1920, 30 fps, de 25 a 40 s.
-- **Um assunto só por vídeo**, com **profundidade 3D** (câmera voando, sem cortes).
+- **Um assunto só por vídeo**, com **profundidade 3D** (câmera sempre voando).
 - O último quadro encontra o primeiro (loop sem emenda).
 - Narração, legenda da fala, título no meio da tela na abertura e chamada para seguir no fim.
 - A frase de cima fica em y=360 (`TOPO` em `motor3d/gerar.py`). O vídeo 004 usa a altura antiga e **não é alterado**.
@@ -16,6 +16,21 @@ Guia para uma pessoa ou outra sessão do Claude fazer um vídeo novo do começo 
 - Temas variados e de impacto: NASA e sua tecnologia, empresas espaciais, naves, galáxias, planetas, satélites,
   tecnologias do dia a dia que vieram do espaço, países que exploram o espaço.
 - Git: commit direto na `main`, sem pull request, com o usuário `h4child`.
+
+### 1.1 Padrão de suspense e realismo (pedido do Rodgger, 28/12/2026)
+
+Vale para todos os vídeos a partir do 022.
+
+- **Suspense no roteiro:** o gancho põe algo em risco ("Ou pousava, ou virava destroços"), cada cena aumenta a tensão e
+  a resposta só vem perto do fim.
+- **Música:** `"musica": {"climax": [CENA, PALAVRA]}` na primeira cena do roteiro. `motor3d/musica.py` monta coração
+  acelerando, cordas, metais graves, subida, um instante de silêncio e o acorde de alívio na palavra do clímax.
+- **Sons:** pelo menos um por cena, e várias camadas nos momentos fortes (motor, fogo, vento, explosão, rádio).
+- **Câmera dinâmica:** muda de ângulo, distância, lente e inclinação em toda cena; pode cortar entre ângulos, com o
+  corte escondido num clarão. O último quadro continua emendando no primeiro. Use `motor3d/cinema.py`: tremor nos
+  impactos (`tremor`), borrão de movimento (`rastro`), aberração de lente (`aberracao`) e reflexo do Sol (`reflexo`).
+- **Realismo:** poeira e fumaça que tampam o fundo (`fumaca`), grão e neblina no chão (`chao`), fogo e brasa com
+  textura, mapas reais na maior resolução. Objetos com o tamanho e as cores dos verdadeiros.
 
 ## 2. Preparar o computador (uma vez)
 
@@ -38,7 +53,8 @@ Isso instala as bibliotecas e baixa as imagens, os sons, a voz e o Whisper. Não
 
 ## 4. Roteiro (`NNN-nome/roteiro.json`)
 
-Uma lista de cenas, em geral 7: abertura, cinco de conteúdo e o cartão de seguir.
+Uma lista de cenas, em geral 7: abertura, cinco de conteúdo e o cartão de seguir. Na primeira, ligue a trilha com
+`"musica"` (seção 1.1).
 
 ```json
 [

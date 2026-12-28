@@ -30,6 +30,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 019 | O GPS depende de Einstein | 32 s | [vídeo](videos/019-gps-einstein/o-gps-depende-de-einstein.mp4) | [postar](videos/019-gps-einstein/POSTAR.md) |
 | 020 | A nave mais longe da Terra | 34 s | [vídeo](videos/020-voyager/a-nave-mais-longe-da-terra.mp4) | [postar](videos/020-voyager/POSTAR.md) |
 | 021 | A NASA bateu num asteroide | 35 s | [vídeo](videos/021-nave-contra-asteroide/a-nave-que-bateu-num-asteroide.mp4) | [postar](videos/021-nave-contra-asteroide/POSTAR.md) |
+| 022 | 7 minutos de terror | 34 s | [vídeo](videos/022-sete-minutos-de-terror/sete-minutos-de-terror.mp4) | [postar](videos/022-sete-minutos-de-terror/POSTAR.md) |
 
 ## Pastas
 

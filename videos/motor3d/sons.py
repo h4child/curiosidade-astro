@@ -14,6 +14,8 @@ from pathlib import Path
 
 import numpy as np
 
+import musica
+
 SR = 48000
 _F, _G = "@fastmotion/sfx/package/sounds", "game-sound-effects/package/public/sounds"
 # nome: arquivo, volume de base, corte de agudos em Hz (0 = sem corte). Todos são CC0.
@@ -114,14 +116,25 @@ def efeitos(pasta, npm, dur):
     return faixa
 
 
-def misturar(pasta, npm, trilha, dur, saida):
+def fundo_musical(pasta, dur, trilha_padrao, saida):
+    """Trilha de suspense se o roteiro pedir ("musica" na primeira cena); senão, o ambiente de sempre."""
+    roteiro, tempos = (json.loads((pasta / f).read_text()) for f in ("roteiro.json", "tempos.json"))
+    plano = roteiro[0].get("musica")
+    if plano:
+        musica.gravar(saida, tempos, plano, dur)
+        return 0.42
+    trilha_padrao(saida)
+    return 0.16
+
+
+def misturar(pasta, npm, trilha, dur, saida, volume=0.16):
     """Junta narração, efeitos e música de fundo; os efeitos baixam um pouco quando a voz fala."""
     fx = efeitos(pasta, npm, dur)
     fx = np.tanh(fx)
     subprocess.run(
         ["ffmpeg", "-y", "-v", "error", "-i", str(pasta / "narracao.flac"), "-stream_loop", "-1", "-i", str(trilha),
          "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-filter_complex",
-         "[0]aresample=48000,pan=stereo|c0=c0|c1=c0,apad,asplit[v][vc];[1]volume=0.16[m];"
+         f"[0]aresample=48000,pan=stereo|c0=c0|c1=c0,apad,asplit=3[v][vc][vm];[1]volume={volume}[m0];[m0][vm]sidechaincompress=threshold=0.04:ratio=3:attack=20:release=350[m];"
          "[2][vc]sidechaincompress=threshold=0.03:ratio=2.5:attack=15:release=220[e];"
          f"[v][m][e]amix=inputs=3:duration=first:normalize=0,atrim=0:{dur:.3f},"
          "loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]",
@@ -138,8 +151,8 @@ def main():
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=duration", "-of",
                                 "csv=p=0", str(video)], check=True, capture_output=True, text=True).stdout)
     with tempfile.TemporaryDirectory() as tmp:
-        base.trilha(Path(tmp) / "som.wav")
-        misturar(pasta.resolve(), npm, Path(tmp) / "som.wav", dur, Path(tmp) / "mix.wav")
+        vol = fundo_musical(pasta.resolve(), dur, base.trilha, Path(tmp) / "som.wav")
+        misturar(pasta.resolve(), npm, Path(tmp) / "som.wav", dur, Path(tmp) / "mix.wav", vol)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", f"{tmp}/mix.wav", "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(saida)], check=True)
 
