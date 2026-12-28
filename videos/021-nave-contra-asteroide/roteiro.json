@@ -1,0 +1,9 @@
+[
+ {"topo": "VOCÊ SABIA...?", "titulo": ["A NASA BATEU", "NUM ASTEROIDE"], "fala": ["A NASA jogou uma nave contra um asteroide. E foi de propósito!"], "sons": [["nave", "motor", 0.7, 1.6], ["asteroide", "grave", 0.8, 2.0]]},
+ {"topo": "MISSÃO DART", "destaque": ["UM TESTE PARA", "DEFENDER A TERRA"], "fala": ["Era a missão Dart, um teste para defender a Terra no futuro."], "sons": [["Dart", "metal"], ["Terra", "scanner"]]},
+ {"topo": "O ALVO", "destaque": ["DIMORPHOS", "150 METROS"], "fala": ["O alvo era Dimorphos, uma pequena lua que gira em volta de outro asteroide. E não oferecia nenhum perigo."], "sons": [["alvo", "bipe"], ["gira", "passa"]]},
+ {"topo": "O IMPACTO", "destaque": ["CERCA DE 22 MIL", "KM POR HORA"], "fala": ["A nave bateu a cerca de vinte e dois mil quilômetros por hora!"], "sons": [["nave", "suspense", 0.8, 1.4], ["bateu", "explosao"], ["bateu", "impacto"], ["hora", "estrondo", 0.6]]},
+ {"topo": "DEU CERTO!", "destaque": ["A VOLTA FICOU", "33 MINUTOS MENOR"], "fala": ["E deu certo: a volta da pequena lua ficou trinta e três minutos mais curta."], "sons": [["certo", "brilho"], ["trinta", "relogio", 0.8, 1.2], ["curta", "encolhe"]]},
+ {"topo": "QUATRO ANOS DEPOIS", "destaque": ["SONDA HERA", "VIU A CRATERA"], "fala": ["Quatro anos depois, a sonda europeia Hera chegou lá e viu uma cratera enorme."], "sons": [["Hera", "radio", 0.8, 1.0], ["viu", "camera"], ["cratera", "batida"]]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]
