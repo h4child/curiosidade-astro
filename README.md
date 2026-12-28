@@ -28,6 +28,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 017 | A lua de duas cores | 32 s | [vídeo](videos/017-lua-de-duas-cores/a-lua-de-duas-cores.mp4) | [postar](videos/017-lua-de-duas-cores/POSTAR.md) |
 | 018 | Em Marte, o pôr do sol é azul | 29 s | [vídeo](videos/018-por-do-sol-azul/o-por-do-sol-de-marte-e-azul.mp4) | [postar](videos/018-por-do-sol-azul/POSTAR.md) |
 | 019 | O GPS depende de Einstein | 32 s | [vídeo](videos/019-gps-einstein/o-gps-depende-de-einstein.mp4) | [postar](videos/019-gps-einstein/POSTAR.md) |
+| 020 | A nave mais longe da Terra | 34 s | [vídeo](videos/020-voyager/a-nave-mais-longe-da-terra.mp4) | [postar](videos/020-voyager/POSTAR.md) |
 
 ## Pastas
 
