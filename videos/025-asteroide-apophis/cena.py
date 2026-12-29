@@ -1,7 +1,7 @@
-"""Apófis em 13/04/2029: a passagem a 32 mil km, entre a Terra e a altura dos satélites geoestacionários.
+"""Apófis: a descoberta, o susto de 2004, o alívio de 2021 e a passagem a 32 mil km em 13/04/2029.
 
 As distâncias estão na escala certa (1 unidade = raio da Terra, 6.371 km); o asteroide e os satélites estão muito
-ampliados. A forma do asteroide é a do modelo de outro (Bennu, da NASA), alongada: ainda não há imagem do Apófis.
+ampliados. A forma do asteroide é a do Toutatis (medida por radar, modelo da NASA): ainda não há imagem de perto do Apófis.
 """
 from pathlib import Path
 
@@ -16,6 +16,7 @@ from nucleo import H, W
 
 PASTA = Path(__file__).parent
 SOL = unitario([.80, .28, .55])
+ORDEM = [0, 1, 3, 4, 2, 5, 6]                         # enquadramento usado em cada cena do roteiro
 VOO = [(0.0, (0, 0, 5), (0, 0, 0)), (3.0, (0, 0, 5), (0, 0, 0))]
 PERTO = unitario([.55, 0, .83])                      # direção do ponto de maior aproximação
 ANDA = unitario(np.cross([0, 1, 0], PERTO) * .86 + np.array([0, .5, 0]))
@@ -65,20 +66,28 @@ class Cena(Base):
         self.terra = Corpo(m.terra(4096), ambiente=.01, macio=.08, borda=.25, luz=(1.3, 1.25, 1.2))
         self.terra.rot = orientar(unitario(PERTO + [.1, .2, 0]), 18, 25)      # Europa e África de frente
         self.rot0 = self.terra.rot
-        base = abrir(m.npm / "nasa-3d-resources/3D Models/1999 RQ36 asteroid/1999 RQ36 asteroid.glb")
-        cinza = base.cor @ [.3, .55, .15]
-        base.cor = np.clip((.17 + (cinza - cinza.mean()) * 1.3)[:, None] * np.array([1.0, .90, .76]), .05, .8)
-        base.mat[:, 1:3] = (0, .9)
-        # Pedras soltas na superfície.
-        import trimesh
+        # Forma real do Toutatis, medida por radar: um asteroide rochoso e alongado, parecido com o Apófis.
+        base = abrir(m.npm / "nasa-3d-resources/3D Printing/Asteroid 4179 Toutatis/Asteroid 4179 Toutatis.stl")
         r = np.random.default_rng(11)
+        _, eixos = np.linalg.eigh(np.cov(base.tri.reshape(-1, 3).T))
+        R = eixos[:, ::-1].T                     # o comprimento em X
+        if np.linalg.det(R) < 0:
+            R[2] *= -1
+        base = base.mover(rot=R)
+        v = base.tri.reshape(-1, 3)
+        base = base.mover(escala=1.75 / (v[:, 0].max() - v[:, 0].min()))
+        meio = base.tri.mean(1)
+        mancha = np.sin(meio @ [9.0, 13.0, 7.0]) * np.sin(meio @ [-11.0, 6.0, 15.0])
+        base.cor[:] = np.clip((.20 + .05 * mancha + r.normal(0, .012, len(meio)))[:, None] * np.array([1.0, .90, .77]), .05, .8)
+        base.mat[:, 1:3] = (0, .9)
+        import trimesh
         bola = trimesh.creation.icosphere(1)
         tri, cor = [], []
-        for i in r.choice(len(base.tri), 800, replace=False):
-            v = bola.vertices * r.uniform(.6, 1.25, (len(bola.vertices), 1)) * (.006 + .028 * r.random() ** 4)
-            tri.append(v[bola.faces] + base.tri[i].mean(0))
-            cor.append(np.tile(np.array([1.0, .90, .76]) * r.uniform(.12, .30), (len(bola.faces), 1)))
-        self.rocha = (base + Malha(np.concatenate(tri), np.concatenate(cor), aspereza=.9)).mover(escala=(1.25, .9, .95))
+        for i in r.choice(len(base.tri), 900, replace=False):
+            v = bola.vertices * r.uniform(.6, 1.25, (len(bola.vertices), 1)) * (.004 + .018 * r.random() ** 4)
+            tri.append(v[bola.faces] + meio[i])
+            cor.append(np.tile(np.array([1.0, .90, .77]) * r.uniform(.14, .30), (len(bola.faces), 1)))
+        self.rocha = base + Malha(np.concatenate(tri), np.concatenate(cor), aspereza=.9)
         self.campo = campo(1.0)
         a = np.radians(np.arange(0, 360, 30))
         self.sats = [np.array([np.cos(x), 0, np.sin(x)]) * GEO for x in a]
@@ -86,8 +95,8 @@ class Cena(Base):
         r = np.random.default_rng(3)
         d = r.normal(size=(700, 3))
         self.po = d / np.linalg.norm(d, axis=1, keepdims=True) * r.uniform(.8, 3.5, (700, 1))
-        self.SUSTO = self.quando(3, "bater")
-        self.NAO = self.quando(4, "não")
+        self.SUSTO = self.quando(2, "bater")
+        self.NAO = self.quando(3, "risco")
         # A linha do horizonte e as colinas da cena do céu.
         x = np.linspace(0, 1, W)
         self.morro = (H * (.70 - .035 * np.sin(5.3 * x + 1) - .018 * np.sin(17 * x) - .007 * np.sin(61 * x + 2))).astype(int)
@@ -95,7 +104,7 @@ class Cena(Base):
     # posição do asteroide ao longo do vídeo (parâmetro s do caminho)
     def s(self, t):
         I, D = self.INI, self.DUR
-        return float(np.interp(t, [0, I[1], I[2], I[3], I[6], D], [-4.2, -3.2, -2.4, 1.4, -5.2, -4.2]))
+        return float(np.interp(t, [0, I[1], I[2], I[4], I[5], I[6], D], [-4.2, -3.2, -6.5, -2.8, 1.5, -5.2, -4.2]))
 
     def onde(self, t):
         return caminho(self.s(t))
@@ -103,25 +112,26 @@ class Cena(Base):
     def camera(self, i, t):
         u = self.u(i, t)
         e = u * u * (3 - 2 * u)
+        j = ORDEM[i]
         a = self.onde(t)
         fora = unitario(a)
         lado = unitario(np.cross([0, 1, 0], fora))
         alto = np.cross(fora, lado)
-        if i == 0 or i == 6:          # junto da rocha, com a Terra atrás
-            v = e if i == 0 else rampa(t, self.INI[6], self.DUR) - 1
+        if j == 0 or j == 6:          # junto da rocha, com a Terra atrás
+            v = e if j == 0 else rampa(t, self.INI[6], self.DUR) - 1
             pos = a + fora * mix(2.6, 1.9, v) + lado * mix(-1.1, -.2, v) + alto * mix(.55, .25, v)
-            return pos, a - fora * 1.0 - alto * .02, 1500, float(mix(-9, 4, v))
-        if i == 1:                    # de frente, comparando com os campos
+            return pos, a - fora * 1.0 + alto * .34, 1500, float(mix(-9, 4, v))
+        if j == 1:                    # de frente, comparando com os campos
             pos = a + fora * mix(1.0, .6, e) + lado * mix(3.2, 2.7, e) + alto * mix(.9, .5, e)
             return pos, a - alto * .28, 1750, float(mix(5, -3, e))
-        if i == 2:                    # de longe: Terra, anel dos satélites e o caminho
+        if j == 2:                    # de longe: Terra, anel dos satélites e o caminho
             pos = mix([4.0, 9.0, 24.0], [12.0, 6.5, 19.0], e)
             return pos, mix([1.0, 0, 2.0], a * .45, e), 1550, float(mix(-6, 6, e))
-        if i == 3:                    # o susto: por trás da rocha, olhando a Terra
+        if j == 3:                    # o susto: por trás da rocha, olhando a Terra
             z = rampa(t, self.SUSTO - .2, self.SUSTO + .8)
             pos = mix(caminho(-9.0) * 1.35 + [0, 2.5, 0], PERTO * 9 + [4.5, 2.0, 0], z)
             return pos, mix([0, 0, 0], PERTO * .8, z), float(mix(1700, 2300, e)), float(mix(12, -6, e))
-        if i == 4:
+        if j == 4:
             pos = mix(PERTO * 13 + np.array([6.0, 5.0, 0]), PERTO * 15 + np.array([-2.0, 8.0, 5.0]), e)
             return pos, PERTO * 2.5, 1500, float(mix(-4, 3, e))
         # céu visto do chão: a câmera quase parada, olhando para cima
@@ -144,7 +154,7 @@ class Cena(Base):
             self.ceu(m, t)
         else:
             self.espaco(m, i, t)
-        return self.acabar(m, i, t, n, (1, 2, 3, 5, 6), (self.SUSTO,), cor=(.9, .85, .75))
+        return self.acabar(m, i, t, n, (1, 2, 3, 4, 5, 6), (self.SUSTO,), cor=(.9, .85, .75))
 
     def espaco(self, m, i, t):
         self.terra.rot = self.rot0 @ girar([0, 1, 0], 4 * np.sin(2 * np.pi * t / self.DUR))
@@ -166,8 +176,8 @@ class Cena(Base):
         if i == 1:
             fora = unitario(a)
             lado = unitario(np.cross([0, 1, 0], fora))
-            d = .62 * 1.25                    # comprimento da rocha na tela = 380 m
-            c = d * 105 / 380
+            d = .62 * 1.75                    # comprimento da rocha na tela = 450 m
+            c = d * 105 / 450
             R = np.stack([-fora, unitario(np.cross(lado, -fora)), lado], 1)
             for j in range(3):
                 v = rampa(t, self.quando(1, "maior") + .25 * j - .1, self.quando(1, "maior") + .25 * j + .25)
@@ -178,18 +188,18 @@ class Cena(Base):
             d = np.linalg.norm
             ang = np.linspace(0, 2 * np.pi, 1100)
             anel = np.stack([np.cos(ang), 0 * ang, np.sin(ang)], 1) * GEO
-            v = rampa(t, self.quando(2, "satélites") - 1.2, self.quando(2, "satélites"))
+            v = rampa(t, self.quando(4, "satélites") - 1.2, self.quando(4, "satélites"))
             m.particulas(anel, d(m.q[:3] - anel, axis=1) * .0008, .25 + .55 * v, [.45, .75, 1.0], desfoque=0)
             for j, p in enumerate(self.sats):
                 self.sat.mover(p, girar([0, 1, 0], -30 * j + 90).T, 1.6).desenhar(m, SOL, **dict(luz, ceu=(.3, .35, .5)))
                 if int(t * 3 + j) % 3 == 0:
                     m.particulas(p[None], .06, 1.6 * (.4 + v), [.5, .85, 1.0], desfoque=0)
-        if i == 2:
-            self.linha(m, -9, 9, [1.0, .78, .35], rampa(t, self.INI[2], self.INI[2] + .8), andar=t)
+        if i == 4:
+            self.linha(m, -9, 9, [1.0, .78, .35], rampa(t, self.INI[4], self.INI[4] + .8), andar=t)
             m.particulas((PERTO * np.linspace(1.02, MIN - .25, 120)[:, None]), .018,
-                         .8 * rampa(t, self.quando(2, "trinta"), self.quando(2, "trinta") + .4), [1.0, 1.0, 1.0], desfoque=0)
-        if i == 3:
-            v = rampa(t, self.INI[3] + .3, self.SUSTO)
+                         .8 * rampa(t, self.quando(4, "trinta"), self.quando(4, "trinta") + .4), [1.0, 1.0, 1.0], desfoque=0)
+        if i == 2:
+            v = rampa(t, self.INI[2] + .3, self.SUSTO)
             self.linha(m, 0, v, [1.0, .16, .10], 1.3, curva=batida, andar=t * 1.5)
             q = tranco(t, self.SUSTO, 1.2)
             if t >= self.SUSTO:
@@ -202,7 +212,7 @@ class Cena(Base):
                     m.particulas(alvo * 1.02 + (e1 * np.cos(x) + e2 * np.sin(x)) * (.08 + .55 * f), .018, 1.6 * (1 - f),
                                  [1.0, .2, .1], desfoque=0)
                 brilho_tela(m, alvo * 1.02, 140, (1.0, .15, .05), .8 * q + .25, tampa=False)
-        if i == 4:
+        if i == 3:
             sai = 1 - rampa(t, self.NAO - .1, self.NAO + .5)
             self.linha(m, 0, 1, [1.0, .16, .10], sai, curva=batida)
             v = rampa(t, self.NAO - .2, self.NAO + .4)

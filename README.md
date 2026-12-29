@@ -33,7 +33,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 022 | 7 minutos de terror | 34 s | [vídeo](videos/022-sete-minutos-de-terror/sete-minutos-de-terror.mp4) | [postar](videos/022-sete-minutos-de-terror/POSTAR.md) |
 | 023 | A nave que tocou o Sol | 40 s | [vídeo](videos/023-nave-que-tocou-o-sol/a-nave-que-tocou-o-sol.mp4) | [postar](videos/023-nave-que-tocou-o-sol/POSTAR.md) |
 | 024 | Perdidos a caminho da Lua (Apollo 13) | 2 min 18 s | [vídeo](videos/024-apollo-13/apollo-13-perdidos-a-caminho-da-lua.mp4) | [postar](videos/024-apollo-13/POSTAR.md) |
-| 025 | Ele vem em 2029: o asteroide Apófis | 33 s | [vídeo](videos/025-asteroide-apophis/asteroide-apophis-2029.mp4) | [postar](videos/025-asteroide-apophis/POSTAR.md) |
+| 025 | Ele vem em 2029: o asteroide Apófis | 46 s | [vídeo](videos/025-asteroide-apophis/asteroide-apophis-2029.mp4) | [postar](videos/025-asteroide-apophis/POSTAR.md) |
 | 026 | O helicóptero que voou em Marte | 28 s | [vídeo](videos/026-helicoptero-em-marte/helicoptero-em-marte.mp4) | [postar](videos/026-helicoptero-em-marte/POSTAR.md) |
 | 027 | O telescópio que vê o passado | 34 s | [vídeo](videos/027-telescopio-webb/telescopio-james-webb.mp4) | [postar](videos/027-telescopio-webb/POSTAR.md) |
 | 028 | Estrela de nêutrons: pesada demais | 27 s | [vídeo](videos/028-estrela-de-neutrons/estrela-de-neutrons.mp4) | [postar](videos/028-estrela-de-neutrons/POSTAR.md) |
