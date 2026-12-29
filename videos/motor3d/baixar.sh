@@ -17,4 +17,4 @@ done
 if [ ! -d nasa-3d-resources ]; then
   git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nasa/NASA-3D-Resources nasa-3d-resources
 fi
-git -C nasa-3d-resources sparse-checkout set "3D Models/Saturn V" "3D Models/Cassini-Huygens (A)" "3D Models/Wide Field Planetary Camera" "3D Models/Mars 2020 Perseverance Rover" "3D Models/Voyager Probe (A)" "3D Models/Voyager Probe (B)" "3D Models/1999 RQ36 asteroid" "3D Printing/Double Asteroid Redirection Test (DART)"
+git -C nasa-3d-resources sparse-checkout set "3D Models/Saturn V" "3D Models/Cassini-Huygens (A)" "3D Models/Wide Field Planetary Camera" "3D Models/Mars 2020 Perseverance Rover" "3D Models/Voyager Probe (A)" "3D Models/Voyager Probe (B)" "3D Models/1999 RQ36 asteroid" "3D Models/Parker Solar Probe" "3D Printing/Double Asteroid Redirection Test (DART)"

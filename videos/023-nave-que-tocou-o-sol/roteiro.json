@@ -1,0 +1,9 @@
+[
+ {"topo": "DÁ PARA CHEGAR LÁ?", "titulo": ["A NAVE QUE", "TOCOU O SOL"], "musica": {"climax": [5, "sobreviveu"]}, "fala": ["Uma nave mergulhou na atmosfera do Sol. Um erro, e ela queimava."], "sons": [["nave", "grave", 0.9, 2.2], ["Sol", "estrondo", 0.6], ["queimava", "fogo", 0.9, 1.6]]},
+ {"topo": "NUNCA TÃO PERTO", "destaque": ["A 6 MILHÕES DE KM", "DA SUPERFÍCIE"], "fala": ["Em dezembro de dois mil e vinte e quatro, a sonda Parker chegou a seis milhões de quilômetros do Sol."], "sons": [["dezembro", "rasante", 0.9], ["Parker", "zumbido", 0.9, 3.0], ["seis", "numero", 0.9], ["Sol", "impacto", 0.8]]},
+ {"topo": "A VELOCIDADE", "destaque": ["QUASE 700 MIL", "KM POR HORA"], "fala": ["Ela passou a quase setecentos mil quilômetros por hora. Nada feito por humanos foi tão rápido."], "sons": [["passou", "motor", 0.9, 4.5], ["passou", "rapido", 1.0], ["setecentos", "vento", 1.0, 3.5], ["rápido", "rasante", 1.0]]},
+ {"topo": "O ESCUDO", "destaque": ["FEITO PARA AGUENTAR", "1.400 GRAUS"], "fala": ["Na frente, um escudo de só onze centímetros, feito para aguentar mil e quatrocentos graus."], "sons": [["frente", "metal", 0.9], ["escudo", "trava", 1.0], ["aguentar", "fogo", 1.0, 3.5], ["graus", "estrondo", 0.7]]},
+ {"topo": "NA SOMBRA", "destaque": ["ATRÁS DELE,", "CERCA DE 30 GRAUS"], "fala": ["E atrás dele, os instrumentos ficam a uns trinta graus, como num dia de verão!"], "sons": [["atrás", "passa", 0.9], ["trinta", "brilho", 0.9], ["verão", "pop", 0.9]]},
+ {"topo": "SOZINHA", "destaque": ["SEM NINGUÉM", "PARA PILOTAR"], "fala": ["Lá, ninguém pode pilotar: ela se corrige sozinha. Dias depois, chegou o sinal. Ela sobreviveu!"], "sons": [["ninguém", "falha", 0.9], ["corrige", "scanner", 0.9], ["corrige", "bipe", 0.9], ["sinal", "radio", 1.0, 1.6], ["sobreviveu", "aplauso", 0.9, 2.5], ["sobreviveu", "impacto", 0.8]]},
+ {"topo": "AGORA VOCÊ SABE!", "final": true, "fala": ["Siga o canal para mais curiosidades!"]}
+]

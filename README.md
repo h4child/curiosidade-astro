@@ -31,6 +31,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 020 | A nave mais longe da Terra | 34 s | [vídeo](videos/020-voyager/a-nave-mais-longe-da-terra.mp4) | [postar](videos/020-voyager/POSTAR.md) |
 | 021 | A NASA bateu num asteroide | 35 s | [vídeo](videos/021-nave-contra-asteroide/a-nave-que-bateu-num-asteroide.mp4) | [postar](videos/021-nave-contra-asteroide/POSTAR.md) |
 | 022 | 7 minutos de terror | 34 s | [vídeo](videos/022-sete-minutos-de-terror/sete-minutos-de-terror.mp4) | [postar](videos/022-sete-minutos-de-terror/POSTAR.md) |
+| 023 | A nave que tocou o Sol | 40 s | [vídeo](videos/023-nave-que-tocou-o-sol/a-nave-que-tocou-o-sol.mp4) | [postar](videos/023-nave-que-tocou-o-sol/POSTAR.md) |
 
 ## Pastas
 
