@@ -1,0 +1,9 @@
+[
+ {"topo": "JÁ TEM DATA", "fala": ["Numa sexta-feira treze, um asteroide vai passar raspando na Terra."], "sons": [["sexta", "grave", 0.9, 2.2], ["asteroide", "rasante", 0.9], ["raspando", "estrondo", 0.6]], "titulo": ["ELE VEM", "EM 2029"], "musica": {"climax": [4, "não"]}},
+ {"topo": "APÓFIS", "fala": ["Ele se chama Apófis, e é maior que três campos de futebol."], "destaque": ["CERCA DE 340 METROS", "DE ROCHA"], "sons": [["Apófis", "impacto", 0.9], ["maior", "cresce", 0.9]]},
+ {"topo": "MUITO PERTO", "fala": ["Vai passar a só trinta e dois mil quilômetros. Mais perto que muitos satélites!"], "destaque": ["A 32 MIL KM", "DO CHÃO"], "sons": [["passar", "rasante", 1.0], ["perto", "suspense", 0.8, 1.5], ["satélites", "bipe", 1.0], ["satélites", "radio", 0.8, 1.5]]},
+ {"topo": "O SUSTO", "fala": ["Quando foi descoberto, em dois mil e quatro, havia chance de ele bater na gente."], "destaque": ["DESCOBERTO EM 2004", "ASSUSTOU O MUNDO"], "sons": [["descoberto", "scanner", 1.0], ["chance", "falha", 0.9], ["bater", "subgrave", 0.9, 2.5]]},
+ {"topo": "E AGORA?", "fala": ["Os novos cálculos são claros: não há risco por pelo menos cem anos."], "destaque": ["SEM RISCO", "POR 100 ANOS OU MAIS"], "sons": [["cálculos", "contagem", 1.0], ["não", "brilho", 1.0], ["risco", "ligar", 0.8]]},
+ {"topo": "A OLHO NU", "fala": ["Na Europa, na África e em parte da Ásia, vai dar para ver sem telescópio!"], "destaque": ["UM PONTO DE LUZ", "CRUZANDO O CÉU"], "sons": [["Europa", "passa", 0.8], ["ver", "brilho", 0.9], ["telescópio", "faisca", 0.9]]},
+ {"topo": "AGORA VOCÊ SABE!", "fala": ["Siga o canal para mais curiosidades!"], "final": true}
+]

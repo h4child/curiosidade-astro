@@ -11,6 +11,7 @@ Desenha os vídeos 005 em diante, sem GPU. Cada vídeo leva uns 7 a 12 minutos e
   vídeo pronto. Os efeitos vêm dos pacotes npm `@fastmotion/sfx` e `game-sound-effects`, todos CC0 (sem crédito).
 - `musica.py`: trilha de suspense feita por código, ligada pelo campo "musica" do roteiro.
 - `cinema.py`: tremor, borrão de movimento, aberração de lente, reflexo do Sol, fumaça e grão de chão.
+- `cenas.py`: o que as cenas com cortes repetem (tempos da fala, câmera com tremor, clarões e halos de luz).
 - `baixar.sh`: baixa os pacotes npm com as imagens. A origem e o crédito de cada uma estão no README do vídeo.
 
 Cada pasta de vídeo tem `roteiro.json` (textos e fala), `tempos.json` e `narracao.flac` (feitos por

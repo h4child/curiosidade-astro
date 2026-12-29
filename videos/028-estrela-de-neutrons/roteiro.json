@@ -1,0 +1,9 @@
+[
+ {"topo": "PESADA DEMAIS", "fala": ["Um pedacinho desta estrela pesa um bilhão de toneladas."], "sons": [["pedacinho", "grave", 0.9, 2.2], ["bilhão", "estrondo", 0.6]], "titulo": ["ESTRELA DE", "NÊUTRONS"], "musica": {"climax": [2, "explode"]}},
+ {"topo": "O FIM", "fala": ["Tudo começa quando uma estrela gigante fica sem combustível."], "destaque": ["UMA GIGANTE", "SEM COMBUSTÍVEL"], "sons": [["gigante", "subgrave", 0.8, 3.0], ["sem", "falha", 0.9], ["combustível", "suspense", 0.9, 1.8]]},
+ {"topo": "SUPERNOVA", "fala": ["O centro dela desaba. E o resto explode!"], "destaque": ["SUPERNOVA", "A GRANDE EXPLOSÃO"], "sons": [["desaba", "encolhe", 1.0], ["desaba", "desce", 0.9], ["explode", "explosao", 0.9], ["explode", "impacto", 1.0], ["explode", "estrondo", 0.9]]},
+ {"topo": "O QUE SOBRA", "fala": ["Sobra uma bola do tamanho de uma cidade, com mais massa que o Sol."], "destaque": ["20 KM", "DO TAMANHO DE UMA CIDADE"], "sons": [["bola", "zumbido", 1.0, 3.0], ["cidade", "scanner", 0.9], ["Sol", "impacto", 0.8]]},
+ {"topo": "QUANTO PESA?", "fala": ["Um cubinho de açúcar feito dela pesaria um bilhão de toneladas!"], "destaque": ["UM CUBINHO", "1 BILHÃO DE TONELADAS"], "sons": [["cubinho", "pop", 1.0], ["pesaria", "queda", 0.9], ["toneladas", "batida", 1.0]]},
+ {"topo": "GIRO MALUCO", "fala": ["E a mais rápida gira mais de setecentas vezes por segundo!"], "destaque": ["716 VOLTAS", "POR SEGUNDO"], "sons": [["gira", "sobe", 0.9], ["gira", "laser", 0.9], ["setecentas", "zumbido", 1.2, 2.5], ["segundo", "faisca", 0.9]]},
+ {"topo": "AGORA VOCÊ SABE!", "fala": ["Siga o canal para mais curiosidades!"], "final": true}
+]
