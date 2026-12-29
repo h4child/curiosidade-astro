@@ -15,7 +15,7 @@ O que você gostaria que ele encontrasse?
 
 ➡️ Siga @curiosidade.astro para mais curiosidades.
 
-Terra: NASA. Fundo: ESO/S. Brunier (CC BY 4.0). Cenas em 3D ilustrativas.
+Imagens e vídeos: NASA, ESA, CSA, STScI. Terra: NASA. Fundo: ESO/S. Brunier (CC BY 4.0). Cenas em 3D ilustrativas.
 
 Narração com voz sintética.
 

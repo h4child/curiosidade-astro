@@ -9,4 +9,5 @@ command -v ffmpeg >/dev/null || { echo "falta o ffmpeg (apt install ffmpeg)"; ex
 [ -d /usr/share/fonts/opentype/inter ] || { echo "falta a fonte Inter (apt install fonts-inter)"; exit 1; }
 bash "$aqui/../motor3d/baixar.sh" "$base/npm"
 python3 "$aqui/modelos.py" "$base"
+python3 "$aqui/reais.py" "$base" || echo "aviso: imagens reais não baixadas (rede); só os vídeos que as usam precisam delas"
 echo "pronto: $base"

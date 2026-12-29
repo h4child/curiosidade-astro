@@ -11,6 +11,7 @@ import numpy as np
 import cinema
 from cenas import Base, brilho_tela, mix, orbita, rampa, tranco
 from malha import Malha, caixa, haste, tubo
+from midia import Midia, cena_real, volta
 from mundo import Corpo, girar, orientar, suave, unitario
 
 PASTA = Path(__file__).parent
@@ -88,6 +89,18 @@ def galaxia(n, raio, semente, normal, cores=((1.0, .86, .62), (.55, .70, 1.0))):
 class Cena(Base):
     def __init__(self, m):
         super().__init__(PASTA)
+        f = lambda nome, corte=None: Midia(m.npm, nome, corte)
+        ouro = f("webb_ouro", (1750, 150, 1300, 1290))
+        self.reais = {
+            0: [(f("webb_pilares"), 0, 0, "IMAGEM REAL · TELESCÓPIO WEBB · 2022", (1.0, 1.15), "cheia")],
+            1: [(f("webb_campo"), 0, 0, "IMAGEM REAL · TELESCÓPIO WEBB · 2022", (1.0, 1.6))],
+            2: [(f("webb_lancamento"), 1.0, 1.6, "VÍDEO REAL · LANÇAMENTO · 25/12/2021", (1.0, 1.08)),
+                (f("webb_espelho"), 14.0, 4.0, "ANIMAÇÃO DA NASA · COMO ELE SE ABRIU", (1.0, 1.05))],
+            3: [(ouro, 0, 0, "FOTO REAL · O ESPELHO NA NASA · 2016", (1.0, 1.15)),
+                (f("webb_peca"), 0, 0, "FOTO REAL · UMA DAS 18 PEÇAS", (1.0, 1.15))],
+            4: [(f("webb_solto"), 0.0, 3.0, "VÍDEO REAL · ADEUS AO WEBB · 25/12/2021", (1.0, 1.15))],
+            5: [(f("webb_momz14"), 0, 0, "IMAGEM REAL · CAMPO DA GALÁXIA MoM-z14", (1.0, 1.7))],
+        }
         self.peca = hexagono(R * .975)
         self.lista = pecas()
         self.coifas = coifa(-1), coifa(1)
@@ -186,7 +199,13 @@ class Cena(Base):
         m.particulas(centro + p * esc, d * .00095 * tam, brilho, cor, desfoque=0)
 
     def desenhar(self, m, voo, fase, k, n):
+        q = self._cena(m, voo, fase, k, n)
+        return volta(q, self, self.reais[0], n / 30) if int(k) >= 6 else q
+
+    def _cena(self, m, voo, fase, k, n):
         i, t = min(int(k), 6), n / 30
+        if i in self.reais:
+            return cena_real(self, self.reais[i], i, t)
         self.vista(m, i, t, .003 + .03 * tranco(t, 0, .7) + .04 * tranco(t, self.ABRIR, 1.2) + .03 * tranco(t, self.GALAXIA, 1.0))
         if i == 4:
             onde = np.array([45.0, 4.0, -620.0])

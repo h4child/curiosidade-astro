@@ -11,6 +11,7 @@ import numpy as np
 import cinema
 from cenas import Base, brilho_tela, mix, orbita, rampa, tranco
 from malha import Malha, abrir, caixa, haste, manta
+from midia import Midia, cena_real, volta
 from mundo import girar, suave, unitario
 
 PASTA = Path(__file__).parent
@@ -56,6 +57,16 @@ def corpo_heli():
 class Cena(Base):
     def __init__(self, m):
         super().__init__(PASTA)
+        f = lambda nome, corte=None: Midia(m.npm, nome, corte)
+        self.reais = {
+            0: [(f("ing_chao", (95, 0, 545, 968)), 0, 0, "FOTO REAL · EM MARTE · 2021", (1.0, 1.15), "cheia")],
+            1: [(f("marte_jezero", (1650, 0, 1150, 640)), 0, 0, "FOTO REAL · MARTE · 2021", (1.0, 1.25))],
+            2: [(f("ing_bancada"), 0, 0, "FOTO REAL · O HELICÓPTERO NA NASA", (1.0, 1.2))],
+            3: [(f("ing_voo", (340, 295, 600, 420)), 6.5, 1.0, "VÍDEO REAL · 19/04/2021", (1.0, 1.08))],
+            4: [(f("ing_3", (0, 230, 720, 420)), 4.0, 2.0, "VÍDEO REAL · 3º VOO · 25/04/2021", (1.0, 1.1)),
+                (f("ing_recorde"), 4.0, 1.5, "CÂMERA DO HELICÓPTERO · 08/04/2022", (1.05, 1.15))],
+            5: [(f("ing_quebrada", (1400, 900, 2500, 2000)), 0, 0, "FOTO REAL · HÉLICE QUEBRADA · 2024", (1.0, 1.2))],
+        }
         self.chao = c22.Terreno(m)
         self.corpo = corpo_heli()
         um = pa()
@@ -123,7 +134,13 @@ class Cena(Base):
         return fim, mix(meio, ini[1], v), 1600, float(mix(6, -9, v))
 
     def desenhar(self, m, voo, fase, k, n):
+        q = self._cena(m, voo, fase, k, n)
+        return volta(q, self, self.reais[0], n / 30) if int(k) >= 6 else q
+
+    def _cena(self, m, voo, fase, k, n):
         i, t = min(int(k), 6), n / 30
+        if i in self.reais:
+            return cena_real(self, self.reais[i], i, t)
         treme = .004 + .05 * tranco(t, 0, .7) + .06 * tranco(t, self.VOOU, .9) + .25 * tranco(t, self.QUEBRA, .8)
         self.vista(m, i, t, treme)
         p, rot, gira = self.heli(i, t)

@@ -4,10 +4,10 @@ Feito em 29/12/2026, no padrão de suspense e realismo (ver [COMO-CRIAR.md](../C
 
 ## O que é real e o que é 3D
 
-- **Reais:** o modelo do Perseverance (NASA), ao fundo. Medidas do helicóptero próximas
-  das reais (rotores de 1,2 m).
-- **Desenhados:** o helicóptero, o terreno, o céu, a poeira, as "moléculas de ar", o caminho do voo e o último pouso.
-  Os voos reais foram mais baixos e mais curtos do que a cena sugere.
+- **Reais (NASA/JPL-Caltech):** foto do Ingenuity em Marte (2021, na abertura e no fim), a cratera Jezero, o helicóptero na NASA, vídeo do primeiro voo (19/04/2021) e do terceiro
+  (25/04/2021), câmera do próprio helicóptero (08/04/2022) e a foto da sombra da hélice quebrada (2024). O modelo do
+  Perseverance também é da NASA.
+- **Desenhados:** nada nas cenas principais; o 3D original ficou só como base da última cena, antes de voltar à abertura.
 
 ## Fatos (conferidos em 29/12/2026)
 

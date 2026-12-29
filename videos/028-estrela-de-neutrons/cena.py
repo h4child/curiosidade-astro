@@ -10,6 +10,7 @@ import numpy as np
 import cinema
 from cenas import Base, brilho_tela, mix, orbita, rampa, tranco
 from malha import Malha, caixa
+from midia import Midia, cena_real, volta, clarao, tela
 from mundo import Corpo, girar, ruido, suave, unitario
 
 PASTA = Path(__file__).parent
@@ -21,6 +22,13 @@ AZUL = np.array([.40, .68, 1.0])
 class Cena(Base):
     def __init__(self, m):
         super().__init__(PASTA)
+        f = lambda nome, corte=None: Midia(m.npm, nome, corte)
+        self.reais = {
+            0: [(f("caranguejo"), 0, 0, "IMAGEM REAL · NEBULOSA DO CARANGUEJO", (1.0, 1.15), "cheia")],
+            1: [(f("wr124"), 0, 0, "IMAGEM REAL · ESTRELA GIGANTE WR 124", (1.0, 1.25), "cheia")],
+            5: [(f("pulsar"), 4.0, 1.0, "ANIMAÇÃO DA NASA · PULSAR", (1.05, 1.2))],
+        }
+        self.caranguejo = f("caranguejo")
         n = ruido(1024, ((2, .5), (6, .8), (18, 1.0)), 9)[:512]
         cor = mix([60, 120, 235], [235, 248, 255], np.clip(.55 + .28 * n, 0, 1)[..., None]).astype(np.uint8)
         self.neutron = Corpo(np.ascontiguousarray(cor), proprio=1.0)
@@ -126,7 +134,18 @@ class Cena(Base):
             brilho_tela(m, (0, 0, 0), 500, (.7, .85, 1.0), .5 * flash * fachos, tampa=False)
 
     def desenhar(self, m, voo, fase, k, n):
+        q = self._cena(m, voo, fase, k, n)
+        return volta(q, self, self.reais[0], n / 30) if int(k) >= 6 else q
+
+    def _cena(self, m, voo, fase, k, n):
         i, t = min(int(k), 6), n / 30
+        if i in self.reais:
+            return cena_real(self, self.reais[i], i, t)
+        # depois da explosão, o que sobrou de uma supernova de verdade
+        if i == 3 and self.u(i, t) < .45:
+            v = self.u(i, t) / .45
+            q = tela(self.caranguejo, 0, v, t, "IMAGEM REAL · RESTO DA SUPERNOVA DE 1054", (1.3, 2.6))
+            return clarao(q, self, i, t)
         treme = .004 + .05 * tranco(t, 0, .7) + .02 * (i == 2) + .5 * tranco(t, self.EXPLODE, 1.1) + .10 * tranco(t, self.PESA, .8)
         self.vista(m, i, t, treme)
         giro = 40 * t if i != 6 else 40 * (t - self.DUR)

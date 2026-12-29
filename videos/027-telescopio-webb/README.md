@@ -4,9 +4,10 @@ Feito em 29/12/2026, no padrão de suspense e realismo (ver [COMO-CRIAR.md](../C
 
 ## O que é real e o que é 3D
 
-- **Reais:** o fundo da Via Láctea e o mapa da Terra (NASA). Formato do espelho (18 peças, 6,5 m) como o real.
-- **Desenhados:** o telescópio, a carenagem, a abertura (resumida: na verdade levou semanas), a luz e as galáxias,
-  inclusive a MoM-z14, que na imagem real é só um pontinho vermelho. Distâncias fora de escala.
+- **Reais:** os Pilares da Criação e o primeiro campo profundo do Webb (ESA/Webb, NASA, CSA, STScI), o lançamento e a última imagem de perto do telescópio se afastando do foguete (25/12/2021), fotos do
+  espelho dourado na NASA e o campo onde está a galáxia MoM-z14 (NASA, ESA, CSA, STScI).
+- **Animação da NASA:** o telescópio se abrindo no espaço.
+- **Desenhados:** as demais cenas em 3D. Distâncias fora de escala.
 
 ## Fatos (conferidos em 29/12/2026)
 

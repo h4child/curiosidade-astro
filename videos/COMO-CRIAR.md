@@ -12,7 +12,7 @@ Guia para uma pessoa ou outra sessão do Claude fazer um vídeo novo do começo 
 - O último quadro encontra o primeiro (loop sem emenda).
 - Narração, legenda da fala, título no meio da tela na abertura e chamada para seguir no fim.
 - A frase de cima fica em y=360 (`TOPO` em `motor3d/gerar.py`). O vídeo 004 usa a altura antiga e **não é alterado**.
-- Imagens reais, públicas e em alta resolução. O que for desenho ou simulação é dito no README do vídeo.
+- **Sempre que existir imagem ou vídeo real, usar (seção 1.2).** Imagens públicas e em alta resolução. O que for desenho ou simulação é dito no README do vídeo.
 - Efeitos sonoros de acordo com a narração e efeitos visuais de espaço.
 - Temas variados e de impacto: NASA e sua tecnologia, empresas espaciais, naves, galáxias, planetas, satélites,
   tecnologias do dia a dia que vieram do espaço, países que exploram o espaço.
@@ -32,6 +32,17 @@ Vale para todos os vídeos a partir do 022.
   impactos (`tremor`), borrão de movimento (`rastro`), aberração de lente (`aberracao`) e reflexo do Sol (`reflexo`).
 - **Realismo:** poeira e fumaça que tampam o fundo (`fumaca`), grão e neblina no chão (`chao`), fogo e brasa com
   textura, mapas reais na maior resolução. Objetos com o tamanho e as cores dos verdadeiros.
+
+### 1.2 Imagens e filmagens reais (pedido do Rodgger, 29/12/2026)
+
+- **Regra do canal: sempre que existir imagem ou vídeo real, ele entra no vídeo.** Coisa real é melhor. O 3D fica só
+  para o que não tem registro. Vale para todos os vídeos novos, inclusive os da rotina diária.
+- Para o loop, se a abertura for real, a última cena volta para ela (`volta`, em `midia.py`).
+- Mostre as datas dos acontecimentos em dia/mês/ano.
+- Procure em `https://images-api.nasa.gov/search?q=...` (NASA), `cdn.esawebb.org` e `cdn.esahubble.org`.
+- Anote o arquivo e o trecho em `ferramentas/reais.py`. Os arquivos não vão para o repositório.
+- Na cena, use `motor3d/midia.py` (`Midia`, `tela`, `cena_real`). Modelos: 025 e 026. Tela cheia (`"cheia"`) para aberturas e imagens em pé. A etiqueta diz se é imagem real,
+  animação ou simulação.
 
 ## 2. Preparar o computador (uma vez)
 

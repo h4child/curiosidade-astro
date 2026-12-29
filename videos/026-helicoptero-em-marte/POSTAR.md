@@ -15,7 +15,7 @@ Ele ainda está lá, parado na areia. O que você diria para ele?
 
 ➡️ Siga @curiosidade.astro para mais curiosidades.
 
-Modelo 3D do jipe: NASA. Cenas em 3D ilustrativas.
+Fotos, vídeos e modelo do jipe: NASA/JPL-Caltech. Outras cenas em 3D ilustrativas.
 
 Narração com voz sintética.
 
@@ -28,6 +28,6 @@ A legenda já traz os créditos. Não apague essa linha: há licenças que exige
 
 ## Antes de postar
 
-- A cena é uma reconstituição em 3D, não são imagens do voo.
+- Os trechos com o selo "real" são da NASA; o resto é reconstituição em 3D.
 - Assista com o som ligado. Confira se o volume da música está do seu gosto.
 - Fontes dos fatos: ver o [README](README.md) desta pasta.

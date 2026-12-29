@@ -4,9 +4,11 @@ Feito em 29/12/2026, no padrão de suspense e realismo (ver [COMO-CRIAR.md](../C
 
 ## O que é real e o que é 3D
 
-- **Reais:** o fundo da Via Láctea. A textura da estrela gigante parte de um mapa do Sol.
-- **Desenhados:** a supernova, a estrela de nêutrons, o campo magnético, os fachos, a cidade e a rede que afunda
-  (um modo de mostrar o peso; não é como um cubinho se comportaria na Terra).
+- **Real:** a estrela gigante WR 124 (NASA, ESA, CSA, STScI, Webb ERO Production Team) e a Nebulosa do Caranguejo, resto da supernova de 1054 (NASA, ESA, J. Hester e A. Loll, Hubble) e a Via
+  Láctea. A textura da estrela gigante parte de um mapa do Sol.
+- **Animação da NASA:** o pulsar girando (NASA Goddard).
+- **Desenhados:** a supernova em 3D, a estrela de nêutrons, a cidade e a rede que afunda. Não existe foto de perto de
+  uma estrela de nêutrons.
 
 ## Fatos (conferidos em 29/12/2026)
 

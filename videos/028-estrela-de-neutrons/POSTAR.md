@@ -15,7 +15,7 @@ Você sabia disso?
 
 ➡️ Siga @curiosidade.astro para mais curiosidades.
 
-Mapa do Sol: Solar System Scope / INOVE (CC BY 4.0). Fundo: ESO/S. Brunier (CC BY 4.0). Cenas em 3D ilustrativas.
+Mapa do Sol: Solar System Scope / INOVE (CC BY 4.0). Fundo: ESO/S. Brunier (CC BY 4.0). Nebulosa do Caranguejo: NASA, ESA (Hubble). Estrela WR 124: NASA, ESA, CSA, STScI (Webb). Pulsar: NASA Goddard. Cenas em 3D ilustrativas.
 
 Narração com voz sintética.
 
@@ -28,6 +28,6 @@ A legenda já traz os créditos. Não apague essa linha: há licenças que exige
 
 ## Antes de postar
 
-- As cenas são ilustrações em 3D, não imagens de telescópio.
+- Só a nebulosa com o selo "real" é imagem de telescópio; o resto é animação ou ilustração.
 - Assista com o som ligado. Confira se o volume da música está do seu gosto.
 - Fontes dos fatos: ver o [README](README.md) desta pasta.
