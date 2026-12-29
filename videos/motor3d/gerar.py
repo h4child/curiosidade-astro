@@ -100,6 +100,11 @@ class Video:
 VIDEO = None
 
 
+def taxa(dur):
+    """Teto da taxa de vídeo, em bit/s: 10 Mbit/s, ou menos para vídeos longos ficarem abaixo de 100 MB no GitHub."""
+    return min(10_000_000, int(85e6 * 8 / dur))
+
+
 def parte(args):
     """Desenha um trecho num processo próprio."""
     q0, q1, saida = args
@@ -107,7 +112,7 @@ def parte(args):
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264",
-         "-preset", "medium", "-crf", "20", "-maxrate", "10M", "-bufsize", "6M", "-threads", "1",
+         "-preset", "medium", "-crf", "20", "-maxrate", str(taxa(VIDEO.n / FPS)), "-bufsize", "6M", "-threads", "1",
          "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
          str(saida)], stdin=subprocess.PIPE)
     for n in range(q0, q1):

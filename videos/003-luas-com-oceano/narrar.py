@@ -21,7 +21,7 @@ PAUSA_FRASE, PAUSA_CENA = 0.22, 0.5
 PRONUNCIA = {"Encélado": "Ensélado", "Valles Marineris": "Vales Marinéris", "é Io,": "é Ío,",
              "SpaceX": "Speice Écs", "Falcon": "Fálcon", "Chandrayaan": "Tchandraiã", "Eric Fossum": "Érik Fóssum",
              "Voyager": "Vóiager",
-             "Dimorphos": "Dimórfos", "Hera": "Héra"}
+             "Dimorphos": "Dimórfos", "Hera": "Héra", "Apollo": "Apolo", "Houston": "Ríuston"}
 
 
 def sintetizador(pasta):

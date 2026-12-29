@@ -6,7 +6,8 @@ Guia para uma pessoa ou outra sessão do Claude fazer um vídeo novo do começo 
 
 ## 1. Regras do canal
 
-- Português do Brasil. Vertical, 1080x1920, 30 fps, de 25 a 40 s.
+- Português do Brasil. Vertical, 1080x1920, 30 fps, de 25 a 40 s (mais longo só a pedido, como o 024; o motor baixa a
+  taxa sozinho para o arquivo caber no GitHub).
 - **Um assunto só por vídeo**, com **profundidade 3D** (câmera sempre voando).
 - O último quadro encontra o primeiro (loop sem emenda).
 - Narração, legenda da fala, título no meio da tela na abertura e chamada para seguir no fim.

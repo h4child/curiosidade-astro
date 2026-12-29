@@ -56,7 +56,8 @@ def compor(tempos, plano, dur):
     # Coração: duas batidas graves, do calmo ao disparado.
     q = 0.1
     while q < cala - .2:
-        passo = np.interp(q, [0, tempos[2]["inicio"], tempos[4]["inicio"], cala], [1.05, .82, .60, .42])
+        pontos = plano.get("coracao") or [[0, 1.05], [2, .82], [4, .60]]     # [cena, segundos entre batidas]
+        passo = np.interp(q, [tempos[c]["inicio"] for c, _ in pontos] + [cala], [p for _, p in pontos] + [.42])
         for atraso, v in ((0, 1.0), (.17, .7)):
             t = tempo(.3)
             f = 46 + 50 * np.exp(-t / .03)
@@ -75,7 +76,7 @@ def compor(tempos, plano, dur):
         q += .15
         k += 1
     # Metais graves ("braam") nas viradas.
-    for i in (2, 3, 4):
+    for i in plano.get("viradas", (2, 3, 4)):
         t = tempo(1.7)
         x = sum(serra(nota(m) * d, t, 18, .82) for m in (26, 38, 45) for d in (.994, 1.006))
         x = np.tanh(x * .9) * env(t, .06, .9) * np.exp(-t / 1.1)

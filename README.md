@@ -32,6 +32,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 021 | A NASA bateu num asteroide | 35 s | [vídeo](videos/021-nave-contra-asteroide/a-nave-que-bateu-num-asteroide.mp4) | [postar](videos/021-nave-contra-asteroide/POSTAR.md) |
 | 022 | 7 minutos de terror | 34 s | [vídeo](videos/022-sete-minutos-de-terror/sete-minutos-de-terror.mp4) | [postar](videos/022-sete-minutos-de-terror/POSTAR.md) |
 | 023 | A nave que tocou o Sol | 40 s | [vídeo](videos/023-nave-que-tocou-o-sol/a-nave-que-tocou-o-sol.mp4) | [postar](videos/023-nave-que-tocou-o-sol/POSTAR.md) |
+| 024 | Perdidos a caminho da Lua (Apollo 13) | 2 min 18 s | [vídeo](videos/024-apollo-13/apollo-13-perdidos-a-caminho-da-lua.mp4) | [postar](videos/024-apollo-13/POSTAR.md) |
 
 ## Pastas
 
