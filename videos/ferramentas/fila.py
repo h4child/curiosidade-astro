@@ -2,6 +2,9 @@
 
     python3 videos/ferramentas/fila.py                       mostra o próximo vídeo a publicar (JSON)
     python3 videos/ferramentas/fila.py --registrar 002 LINK  anota que o 002 foi publicado hoje
+    python3 videos/ferramentas/fila.py --registrar 002 LINK --vaga 15:00  idem, pela tarefa das 15:00
+
+"vaga" é o horário da tarefa que publicou (15:00 ou 17:30). Post feito a pedido, fora da rotina, não leva vaga.
 
 A ordem é a do número da pasta. O registro fica em videos/publicados.json.
 """
@@ -42,6 +45,7 @@ def dados(numero, pasta):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--registrar", nargs=2, metavar=("NNN", "LINK"))
+    p.add_argument("--vaga", choices=["15:00", "17:30"])
     a = p.parse_args()
     registro = json.loads(REGISTRO.read_text())
     feitos = {r["video"] for r in registro}
@@ -53,7 +57,10 @@ def main():
             raise SystemExit(f"não existe vídeo {numero}")
         if numero in feitos:
             raise SystemExit(f"o vídeo {numero} já está no registro")
-        registro.append({"video": numero, "data": hoje(), "link": link})
+        novo = {"video": numero, "data": hoje(), "link": link}
+        if a.vaga:
+            novo["vaga"] = a.vaga
+        registro.append(novo)
         REGISTRO.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n")
         return
 
