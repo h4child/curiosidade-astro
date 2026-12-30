@@ -37,6 +37,7 @@ Vídeos curtos sobre astronomia e espaço para o Instagram **@curiosidade.astro*
 | 026 | O helicóptero que voou em Marte | 28 s | [vídeo](videos/026-helicoptero-em-marte/helicoptero-em-marte.mp4) | [postar](videos/026-helicoptero-em-marte/POSTAR.md) |
 | 027 | O telescópio que vê o passado | 34 s | [vídeo](videos/027-telescopio-webb/telescopio-james-webb.mp4) | [postar](videos/027-telescopio-webb/POSTAR.md) |
 | 028 | Estrela de nêutrons: pesada demais | 27 s | [vídeo](videos/028-estrela-de-neutrons/estrela-de-neutrons.mp4) | [postar](videos/028-estrela-de-neutrons/POSTAR.md) |
+| 029 | Uma galáxia vem aí | 34 s | [vídeo](videos/029-andromeda/uma-galaxia-vem-ai.mp4) | [postar](videos/029-andromeda/POSTAR.md) |
 
 ## Pastas
 

@@ -1,0 +1,196 @@
+[
+ {
+  "topo": "ALERTA CÓSMICO",
+  "titulo": [
+   "UMA GALÁXIA",
+   "VEM AÍ"
+  ],
+  "fala": [
+   "Uma galáxia inteira está vindo na nossa direção."
+  ],
+  "sons": [
+   [
+    "galáxia",
+    "grave",
+    0.9,
+    2.2
+   ],
+   [
+    "direção",
+    "estrondo",
+    0.55
+   ]
+  ],
+  "musica": {
+   "climax": [
+    6,
+    "metade"
+   ]
+  }
+ },
+ {
+  "topo": "ANDRÔMEDA",
+  "destaque": [
+   "2,5 MILHÕES",
+   "DE ANOS-LUZ"
+  ],
+  "fala": [
+   "É Andrômeda. Num céu bem escuro, dá para ver a olho nu."
+  ],
+  "sons": [
+   [
+    "Andrômeda",
+    "impacto",
+    0.8
+   ],
+   [
+    "ver",
+    "brilho",
+    0.9
+   ]
+  ]
+ },
+ {
+  "topo": "CADA VEZ MAIS PERTO",
+  "destaque": [
+   "110 KM",
+   "POR SEGUNDO"
+  ],
+  "fala": [
+   "E ela chega perto a quase quatrocentos mil quilômetros por hora!"
+  ],
+  "sons": [
+   [
+    "chega",
+    "rapido",
+    0.9
+   ],
+   [
+    "quatrocentos",
+    "contagem",
+    0.9,
+    1.5
+   ],
+   [
+    "hora",
+    "subgrave",
+    0.8,
+    2.0
+   ]
+  ]
+ },
+ {
+  "topo": "O CÉU DO FUTURO",
+  "destaque": [
+   "DAQUI A BILHÕES",
+   "DE ANOS"
+  ],
+  "fala": [
+   "Um dia, daqui a bilhões de anos, ela pode tomar conta do nosso céu."
+  ],
+  "sons": [
+   [
+    "bilhões",
+    "relogio",
+    0.9,
+    1.8
+   ],
+   [
+    "céu",
+    "suspense",
+    0.8,
+    2.2
+   ]
+  ]
+ },
+ {
+  "topo": "O CHOQUE",
+  "destaque": [
+   "DUAS GALÁXIAS",
+   "VIRAM UMA"
+  ],
+  "fala": [
+   "As duas podem se rasgar e se juntar numa galáxia só."
+  ],
+  "sons": [
+   [
+    "rasgar",
+    "estica",
+    1.0
+   ],
+   [
+    "juntar",
+    "estrondo",
+    0.8
+   ],
+   [
+    "só",
+    "impacto",
+    0.9
+   ]
+  ]
+ },
+ {
+  "topo": "E AS ESTRELAS?",
+  "destaque": [
+   "QUASE NENHUMA",
+   "VAI BATER"
+  ],
+  "fala": [
+   "Mesmo assim, quase nenhuma estrela bate em outra. O espaço entre elas é enorme."
+  ],
+  "sons": [
+   [
+    "estrela",
+    "brilho",
+    0.8
+   ],
+   [
+    "espaço",
+    "rapido",
+    0.8
+   ],
+   [
+    "enorme",
+    "subgrave",
+    0.8,
+    2.5
+   ]
+  ]
+ },
+ {
+  "topo": "A REVIRAVOLTA",
+  "destaque": [
+   "CHANCE DE 50%",
+   "EM 10 BILHÕES DE ANOS"
+  ],
+  "fala": [
+   "Só que um estudo novo mudou tudo: a chance desse choque é de apenas metade."
+  ],
+  "sons": [
+   [
+    "mudou",
+    "falha",
+    0.8
+   ],
+   [
+    "chance",
+    "suspense",
+    0.8,
+    1.8
+   ],
+   [
+    "metade",
+    "impacto",
+    1.0
+   ]
+  ]
+ },
+ {
+  "topo": "AGORA VOCÊ SABE!",
+  "final": true,
+  "fala": [
+   "Siga o canal para mais curiosidades!"
+  ]
+ }
+]
